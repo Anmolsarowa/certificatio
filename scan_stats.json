@@ -1,8 +1,8 @@
 {
-  "last_scan": "2026-12-06T13:01:25.287204",
+  "last_scan": "2026-12-06T21:40:41.077467",
   "last_stats": {
-    "total_posts_evaluated": 719,
-    "excluded_by_patterns": 36,
+    "total_posts_evaluated": 718,
+    "excluded_by_patterns": 35,
     "excluded_no_voucher_phrase": 683,
     "excluded_no_microsoft_context": 0,
     "verified_alerts": 0,
