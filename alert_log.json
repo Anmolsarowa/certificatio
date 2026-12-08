@@ -1,93 +1,5 @@
 [
   {
-    "tier": "EVENT",
-    "title": "Duration -\n                                                        10 HoursPL-500: Power Automate RPA Developer - ENIn this course you will demonstrat",
-    "link": "https://skillupwithlevelup.com/course-detail/1776165",
-    "source": "Web: LevelUp Certification Prep",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1776165",
-    "found_at": "2026-08-28T23:29:15.486660"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Duration -\n                                                        10 HoursPL-600: Power Platform Solution Architect - ENIn this course, you will lear",
-    "link": "https://skillupwithlevelup.com/course-detail/1776166",
-    "source": "Web: LevelUp Certification Prep",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1776166",
-    "found_at": "2026-08-28T23:29:15.486766"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Duration -\n                                                        10 HoursAZ-500: Azure Security Engineer - ENAZ-500 is designed to Demonstrate the s",
-    "link": "https://skillupwithlevelup.com/course-detail/1776167",
-    "source": "Web: LevelUp Certification Prep",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1776167",
-    "found_at": "2026-08-28T23:29:15.486867"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Duration -\n                                                        10 HoursSC-300: Identity and Access Administrator - ENIn this course you will demon",
-    "link": "https://skillupwithlevelup.com/course-detail/1776168",
-    "source": "Web: LevelUp Certification Prep",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1776168",
-    "found_at": "2026-08-28T23:29:15.486965"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Duration -\n                                                        10 HoursAZ-305: Azure Solution Architect - ENThis course measures your ability to a",
-    "link": "https://skillupwithlevelup.com/course-detail/1776169",
-    "source": "Web: LevelUp Certification Prep",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1776169",
-    "found_at": "2026-08-28T23:29:15.487063"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Microsoft Virtual Training Days",
-    "link": "https://www.microsoft.com/es-mx/events/category/microsoft-virtual-training-days",
-    "source": "Web: Microsoft Virtual Training Days",
-    "reason": "Event voucher phrase: 'virtual training day'",
-    "found_at": "2026-09-09T03:51:05.118943"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Copiar URL al correo electrónico",
-    "link": "mailto:?subject=Check%20out%20these%20upcoming%20Microsoft%20Events&body=https://www.microsoft.com/es-mx/events/category/microsoft-virtual-training-days",
-    "source": "Web: Microsoft Virtual Training Days",
-    "reason": "Voucher URL pattern matched: mailto:?subject=Check%20out%20these%20upcoming%20Microsoft%20Events&body=https:/",
-    "found_at": "2026-09-09T03:51:05.121399"
-  },
-  {
-    "tier": "VOUCHER",
-    "title": "AI-300 (Locked in - need cram tips/resources)",
-    "link": "https://www.reddit.com/r/AzureCertification/comments/1warkd3/ai300_locked_in_need_cram_tipsresources/",
-    "source": "Reddit: Azure Certification",
-    "reason": "Guaranteed voucher phrase: 'skills fest voucher'",
-    "found_at": "2026-09-09T14:15:02.133060"
-  },
-  {
-    "tier": "EVENT",
-    "title": "*Terms and Conditions apply",
-    "link": "https://skillupwithlevelup.com/cert-faqs",
-    "source": "Web: LevelUp Home",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/cert-faqs",
-    "found_at": "2026-09-16T07:26:03.747332"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Microsoft Virtual Training Days",
-    "link": "https://www.microsoft.com/es-cl/events/category/microsoft-virtual-training-days",
-    "source": "Web: Microsoft Virtual Training Days",
-    "reason": "Event voucher phrase: 'virtual training day'",
-    "found_at": "2026-09-20T15:43:44.978363"
-  },
-  {
-    "tier": "EVENT",
-    "title": "Copiar URL al correo electrónico",
-    "link": "mailto:?subject=Check%20out%20these%20upcoming%20Microsoft%20Events&body=https://www.microsoft.com/es-cl/events/category/microsoft-virtual-training-days",
-    "source": "Web: Microsoft Virtual Training Days",
-    "reason": "Voucher URL pattern matched: mailto:?subject=Check%20out%20these%20upcoming%20Microsoft%20Events&body=https:/",
-    "found_at": "2026-09-20T15:43:44.981385"
-  },
-  {
     "tier": "VOUCHER",
     "title": "Passed AI-103 today (2 months prep)",
     "link": "https://www.reddit.com/r/AzureCertification/comments/1wqn611/passed_ai103_today_2_months_prep/",
@@ -1598,5 +1510,93 @@
     "source": "Web: LevelUp Certification Prep",
     "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1776169",
     "found_at": "2026-11-27T13:36:40.411466"
+  },
+  {
+    "tier": "EVENT",
+    "title": "AI Business Solutions (ABS)",
+    "link": "https://skillupwithlevelup.com/courses?solution_areas=81034",
+    "source": "Web: LevelUp Home",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/courses?solution_areas=81034",
+    "found_at": "2026-12-08T17:54:09.520893"
+  },
+  {
+    "tier": "EVENT",
+    "title": "AI Business Solutions (ABS)",
+    "link": "https://skillupwithlevelup.com/certification-prep-on-demand?solution_areas=81034",
+    "source": "Web: LevelUp Home",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/certification-prep-on-demand?solution_areas=81034",
+    "found_at": "2026-12-08T17:54:09.520939"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        10 HoursAB-100: Agentic AI Business Solutions ArchitectAs a learner for this certif",
+    "link": "https://skillupwithlevelup.com/course-detail/2426785",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2426785",
+    "found_at": "2026-12-08T17:54:16.083248"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        12 HoursAB-730 & AB-731: AI Business Certification Prep – ENAB-730: AI Business Pro",
+    "link": "https://skillupwithlevelup.com/course-detail/2331326",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2331326",
+    "found_at": "2026-12-08T17:54:16.083506"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        20 HoursAccelerate Agentic AIThis is a comprehensive learning journey designed to r",
+    "link": "https://skillupwithlevelup.com/course-detail/2307124",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2307124",
+    "found_at": "2026-12-08T17:54:16.083659"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        1 HourAccelerate Agentic AI - Frontier Engineer AssessmentTake this Frontier Transf",
+    "link": "https://skillupwithlevelup.com/course-detail/2431478",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2431478",
+    "found_at": "2026-12-08T17:54:16.083749"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        1.5 HoursAccelerate Frontier transformation with Microsoft Copilot, Cowork & Agents",
+    "link": "https://skillupwithlevelup.com/course-detail/1788071",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1788071",
+    "found_at": "2026-12-08T17:54:16.083931"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        6 HoursAccelerate Transformation with Microsoft Cloud and AI technologies through A",
+    "link": "https://skillupwithlevelup.com/course-detail/2262864",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2262864",
+    "found_at": "2026-12-08T17:54:16.084083"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        1 HourActivate organizational intelligence with Microsoft IQThis course explores ho",
+    "link": "https://skillupwithlevelup.com/course-detail/2435386",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2435386",
+    "found_at": "2026-12-08T17:54:16.084244"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        1 HourActivate Organizational Intelligence with Microsoft IQ - Frontier Engineer As",
+    "link": "https://skillupwithlevelup.com/course-detail/2421493",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2421493",
+    "found_at": "2026-12-08T17:54:16.084345"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        30 MinuteAdditional ResellersThis training module provides a comprehensive overview",
+    "link": "https://skillupwithlevelup.com/course-detail/2440103",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2440103",
+    "found_at": "2026-12-08T17:54:16.084447"
   }
 ]

@@ -1,82 +1,4 @@
 {
-  "05ba3bbfd60da90d48a0593306230c26": {
-    "link": "https://skillupwithlevelup.com/courses?solution_areas=81034",
-    "source": "LevelUp Home",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:13.435937"
-  },
-  "2702c5d7edc463c332db65ea4f3bf05c": {
-    "link": "https://skillupwithlevelup.com/certification-prep-on-demand?solution_areas=81034",
-    "source": "LevelUp Home",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:13.435985"
-  },
-  "742d37aec15a615d1fc3bfa3f7e4d532": {
-    "link": "https://skillupwithlevelup.com/course-detail/2426785",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.701326"
-  },
-  "ae55664d3812ddf0a6480867a10782d7": {
-    "link": "https://skillupwithlevelup.com/course-detail/2331326",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.701573"
-  },
-  "e7170df541e34e89930c0055efcf6677": {
-    "link": "https://skillupwithlevelup.com/course-detail/2307124",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.701745"
-  },
-  "310ffc61df09694823069581a3809f58": {
-    "link": "https://skillupwithlevelup.com/course-detail/2431478",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.701842"
-  },
-  "948849615c2f70760eb0f8a777bff818": {
-    "link": "https://skillupwithlevelup.com/course-detail/1788071",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702028"
-  },
-  "d4015acc32b483206d8cc5e8b919dec8": {
-    "link": "https://skillupwithlevelup.com/course-detail/2262864",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702184"
-  },
-  "48790b6aeb9fc56f0508cbda5e180d45": {
-    "link": "https://skillupwithlevelup.com/course-detail/2435386",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702344"
-  },
-  "98407614e4cc8762365fb93f85fca775": {
-    "link": "https://skillupwithlevelup.com/course-detail/2421493",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702444"
-  },
-  "9a84a26f7b52e6c02169327578897779": {
-    "link": "https://skillupwithlevelup.com/course-detail/2440103",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702549"
-  },
-  "b68420a240f405ef11a93a92ae59e2be": {
-    "link": "https://skillupwithlevelup.com/course-detail/2440107",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702682"
-  },
-  "2aba20afa75010ec80bbc0c44b77fb09": {
-    "link": "https://skillupwithlevelup.com/course-detail/2266495",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-08T12:59:20.702815"
-  },
   "b86f0047a751f144c4695ae26795f7e3": {
     "link": "https://skillupwithlevelup.com/course-detail/2620379",
     "source": "LevelUp Courses",
@@ -364,5 +286,71 @@
     "source": "LevelUp Certification Prep",
     "priority": "EVENT",
     "seen_at": "2026-11-27T13:36:40.411468"
+  },
+  "05ba3bbfd60da90d48a0593306230c26": {
+    "link": "https://skillupwithlevelup.com/courses?solution_areas=81034",
+    "source": "LevelUp Home",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:09.520898"
+  },
+  "2702c5d7edc463c332db65ea4f3bf05c": {
+    "link": "https://skillupwithlevelup.com/certification-prep-on-demand?solution_areas=81034",
+    "source": "LevelUp Home",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:09.520942"
+  },
+  "742d37aec15a615d1fc3bfa3f7e4d532": {
+    "link": "https://skillupwithlevelup.com/course-detail/2426785",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.083252"
+  },
+  "ae55664d3812ddf0a6480867a10782d7": {
+    "link": "https://skillupwithlevelup.com/course-detail/2331326",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.083508"
+  },
+  "e7170df541e34e89930c0055efcf6677": {
+    "link": "https://skillupwithlevelup.com/course-detail/2307124",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.083662"
+  },
+  "310ffc61df09694823069581a3809f58": {
+    "link": "https://skillupwithlevelup.com/course-detail/2431478",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.083751"
+  },
+  "948849615c2f70760eb0f8a777bff818": {
+    "link": "https://skillupwithlevelup.com/course-detail/1788071",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.083933"
+  },
+  "d4015acc32b483206d8cc5e8b919dec8": {
+    "link": "https://skillupwithlevelup.com/course-detail/2262864",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.084086"
+  },
+  "48790b6aeb9fc56f0508cbda5e180d45": {
+    "link": "https://skillupwithlevelup.com/course-detail/2435386",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.084246"
+  },
+  "98407614e4cc8762365fb93f85fca775": {
+    "link": "https://skillupwithlevelup.com/course-detail/2421493",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.084347"
+  },
+  "9a84a26f7b52e6c02169327578897779": {
+    "link": "https://skillupwithlevelup.com/course-detail/2440103",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-08T17:54:16.084451"
   }
 }
