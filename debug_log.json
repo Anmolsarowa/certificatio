@@ -1,11 +1,75 @@
 [
   {
+    "title": "Top 10 Reasons to Learn AWS - Simplilearn.com",
+    "source": "Google News: LevelUp Voucher",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83QTdiYVZ0c2p1T1I4MXZUNlVmTTRWNjZrTE5TR3JueW41c0VnTk1JQUVDVjRlSGVpRHBFRlduVW9FZEFEWExMc3RwZHNKVkFFUXVUSlYyZUlkZmxZQnhxeml0bG1oVWs?oc=5",
+    "time": "2026-12-09T03:27:18.004153"
+  },
+  {
+    "title": "Level up your cybersecurity curriculum with MSLE - Microsoft",
+    "source": "Google News: LevelUp Voucher",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakxJNVgzMjVfcVVDN3JITDNnUzdnNjZHSHNQWEJZa0pvX2NWVGw0YVdIb3cwNk1nTnYwWE1TalQyM0V3aFJLdHNlVHBoTjdRQ0pWMkY1MnVQTEtCSWZoUXl2MWs1dUEzc3c2enc4ZnpDUUI3dzZHd1d0dUVfRFpHeUNuZ0h3elpFcWJvUGFQbVQyRmUxVXpPSDg1X2lhSUJSSjRrbkxrQQ?oc=5",
+    "time": "2026-12-09T03:27:18.004218"
+  },
+  {
+    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+    "source": "MS Azure Blog",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+    "time": "2026-12-09T03:27:19.656975"
+  },
+  {
+    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
+    "source": "MS Azure Blog",
+    "tier": null,
+    "reason": "EXCLUDED: 'oracle'",
+    "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
+    "time": "2026-12-09T03:27:19.657004"
+  },
+  {
+    "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+    "source": "MS Azure Blog",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+    "time": "2026-12-09T03:27:19.657090"
+  },
+  {
+    "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+    "source": "MS Azure Blog",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+    "time": "2026-12-09T03:27:19.657165"
+  },
+  {
+    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
+    "source": "MS Azure Blog",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+    "time": "2026-12-09T03:27:19.657229"
+  },
+  {
+    "title": "Continuous improvement comes to Microsoft Foundry",
+    "source": "MS Azure Blog",
+    "tier": null,
+    "reason": "No voucher phrase matched",
+    "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+    "time": "2026-12-09T03:27:19.657280"
+  },
+  {
     "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
     "source": "MS Azure Blog",
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
-    "time": "2026-12-08T17:53:36.531987"
+    "time": "2026-12-09T03:27:19.657358"
   },
   {
     "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
@@ -13,7 +77,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-    "time": "2026-12-08T17:53:36.532051"
+    "time": "2026-12-09T03:27:19.657424"
   },
   {
     "title": "Stop treating agents as one-off projects and start running them as a continuous discipline",
@@ -21,7 +85,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
-    "time": "2026-12-08T17:53:36.532113"
+    "time": "2026-12-09T03:27:19.657487"
   },
   {
     "title": "Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200",
@@ -29,7 +93,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/",
-    "time": "2026-12-08T17:53:36.532176"
+    "time": "2026-12-09T03:27:19.657551"
   },
   {
     "title": "Did the MacBook Neo define 2026?",
@@ -37,7 +101,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/BMUTUsuRp5M",
-    "time": "2026-12-08T17:53:38.201569"
+    "time": "2026-12-09T03:27:21.213172"
   },
   {
     "title": "Light Phone’s new Tool Library #Vergecast",
@@ -45,7 +109,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/SVZqOIcrsG8",
-    "time": "2026-12-08T17:53:38.201686"
+    "time": "2026-12-09T03:27:21.213272"
   },
   {
     "title": "Phone operators were the original agents #Vergecast",
@@ -53,7 +117,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/ygb4XQMmDpM",
-    "time": "2026-12-08T17:53:38.201762"
+    "time": "2026-12-09T03:27:21.213351"
   },
   {
     "title": "The first phone’s killer app was talking | The Vergecast",
@@ -61,7 +125,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/watch?v=aZXOQ4g-Ygg",
-    "time": "2026-12-08T17:53:38.201890"
+    "time": "2026-12-09T03:27:21.213489"
   },
   {
     "title": "Our 2027 predictions #Vergecast",
@@ -69,7 +133,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/71rBEDSooqI",
-    "time": "2026-12-08T17:53:38.201971"
+    "time": "2026-12-09T03:27:21.213575"
   },
   {
     "title": "2027: The year of retro tech? Presented by @verizon",
@@ -77,7 +141,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/zueP-xgxA5M",
-    "time": "2026-12-08T17:53:38.202058"
+    "time": "2026-12-09T03:27:21.213675"
   },
   {
     "title": "AI gadgets are coming, and other tech predictions for 2027",
@@ -85,7 +149,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/watch?v=M9fdW0Egz4Q",
-    "time": "2026-12-08T17:53:38.202177"
+    "time": "2026-12-09T03:27:21.213802"
   },
   {
     "title": "Come see us live at CES! RSVP below.",
@@ -93,7 +157,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/rfp1euUTgAc",
-    "time": "2026-12-08T17:53:38.202253"
+    "time": "2026-12-09T03:27:21.213881"
   },
   {
     "title": "Meta’s Muse Charm is here #Vergecast",
@@ -101,7 +165,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/MxuJ6QEQk_E",
-    "time": "2026-12-08T17:53:38.202335"
+    "time": "2026-12-09T03:27:21.213965"
   },
   {
     "title": "AI vs. encryption #Vergecast",
@@ -109,7 +173,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/GwtWxuTFLLA",
-    "time": "2026-12-08T17:53:38.202401"
+    "time": "2026-12-09T03:27:21.214036"
   },
   {
     "title": "Google Maps’ lesson for the AI industry #Vergecast",
@@ -117,7 +181,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/t1bfOaBTweE",
-    "time": "2026-12-08T17:53:38.202475"
+    "time": "2026-12-09T03:27:21.214111"
   },
   {
     "title": "Jensen Huang's testimony does not compute | The Vergecast",
@@ -125,7 +189,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/watch?v=tbHjX_0jVLA",
-    "time": "2026-12-08T17:53:38.202626"
+    "time": "2026-12-09T03:27:21.214270"
   },
   {
     "title": "What happened in today’s hearing with Nvidia CEO",
@@ -133,7 +197,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/4MPJTQ0ZS1s",
-    "time": "2026-12-08T17:53:38.202718"
+    "time": "2026-12-09T03:27:21.214356"
   },
   {
     "title": "Jensen Huang struggled during his testimony #Vergecast",
@@ -141,7 +205,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/aHiR0E4LZLA",
-    "time": "2026-12-08T17:53:38.202792"
+    "time": "2026-12-09T03:27:21.214431"
   },
   {
     "title": "Congress attempts to pronounce Nvidia",
@@ -149,7 +213,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.youtube.com/shorts/uv4QfySJwwo",
-    "time": "2026-12-08T17:53:38.202853"
+    "time": "2026-12-09T03:27:21.214498"
   },
   {
     "title": "Download Microsoft Edge",
@@ -157,7 +221,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/p/?LinkID=2092881 ",
-    "time": "2026-12-08T17:53:45.926213"
+    "time": "2026-12-09T03:27:28.026237"
   },
   {
     "title": "More info about Internet Explorer and Microsoft Edge",
@@ -165,7 +229,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
-    "time": "2026-12-08T17:53:45.926258"
+    "time": "2026-12-09T03:27:28.026284"
   },
   {
     "title": "Browse all paths",
@@ -173,7 +237,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/training/browse/",
-    "time": "2026-12-08T17:53:45.926326"
+    "time": "2026-12-09T03:27:28.026342"
   },
   {
     "title": "Browse training",
@@ -181,7 +245,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/training/browse/",
-    "time": "2026-12-08T17:53:45.926368"
+    "time": "2026-12-09T03:27:28.026380"
   },
   {
     "title": "Explore career paths",
@@ -189,7 +253,7 @@
     "tier": null,
     "reason": "EXCLUDED: 'career path'",
     "link": "https://developer.microsoft.com/en-us/training/career-paths/",
-    "time": "2026-12-08T17:53:45.926395"
+    "time": "2026-12-09T03:27:28.026404"
   },
   {
     "title": "Explore Student Hub",
@@ -197,7 +261,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/training/student-hub",
-    "time": "2026-12-08T17:53:45.926437"
+    "time": "2026-12-09T03:27:28.026444"
   },
   {
     "title": "Browse learning paths and modules",
@@ -205,7 +269,7 @@
     "tier": null,
     "reason": "EXCLUDED: 'learning path'",
     "link": "https://developer.microsoft.com/en-us/training/browse/",
-    "time": "2026-12-08T17:53:45.926463"
+    "time": "2026-12-09T03:27:28.026468"
   },
   {
     "title": "Explore career paths",
@@ -213,7 +277,7 @@
     "tier": null,
     "reason": "EXCLUDED: 'career path'",
     "link": "https://developer.microsoft.com/en-us/training/career-paths/",
-    "time": "2026-12-08T17:53:45.926487"
+    "time": "2026-12-09T03:27:28.026489"
   },
   {
     "title": "Explore Student Hub",
@@ -221,7 +285,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/training/student-hub/",
-    "time": "2026-12-08T17:53:45.926527"
+    "time": "2026-12-09T03:27:28.026526"
   },
   {
     "title": "See what others are learning",
@@ -229,7 +293,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/learn/browse/",
-    "time": "2026-12-08T17:53:45.926572"
+    "time": "2026-12-09T03:27:28.026569"
   },
   {
     "title": "Your Privacy Choices",
@@ -237,7 +301,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://aka.ms/yourcaliforniaprivacychoices",
-    "time": "2026-12-08T17:53:45.926626"
+    "time": "2026-12-09T03:27:28.026632"
   },
   {
     "title": "Previous Versions",
@@ -245,7 +309,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/previous-versions/",
-    "time": "2026-12-08T17:53:45.926665"
+    "time": "2026-12-09T03:27:28.026657"
   },
   {
     "title": "Consumer Health Privacy",
@@ -253,7 +317,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?linkid=2259814",
-    "time": "2026-12-08T17:53:45.926700"
+    "time": "2026-12-09T03:27:28.026684"
   },
   {
     "title": "Download Microsoft Edge",
@@ -261,7 +325,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/p/?LinkID=2092881 ",
-    "time": "2026-12-08T17:53:48.334820"
+    "time": "2026-12-09T03:27:30.224488"
   },
   {
     "title": "More info about Internet Explorer and Microsoft Edge",
@@ -269,7 +333,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/lifecycle/faq/internet-explorer-microsoft-edge",
-    "time": "2026-12-08T17:53:48.334865"
+    "time": "2026-12-09T03:27:30.224535"
   },
   {
     "title": "Microsoft Learn troubleshooting page",
@@ -277,7 +341,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/support/troubleshooting",
-    "time": "2026-12-08T17:53:48.334944"
+    "time": "2026-12-09T03:27:30.224621"
   },
   {
     "title": "Microsoft Learn profile",
@@ -285,7 +349,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335003"
+    "time": "2026-12-09T03:27:30.224676"
   },
   {
     "title": "Microsoft Learn profile",
@@ -293,7 +357,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335036"
+    "time": "2026-12-09T03:27:30.224707"
   },
   {
     "title": "Microsoft Learn troubleshooting page",
@@ -301,7 +365,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/support/troubleshooting",
-    "time": "2026-12-08T17:53:48.335071"
+    "time": "2026-12-09T03:27:30.224741"
   },
   {
     "title": "Microsoft Learn profile",
@@ -309,7 +373,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335111"
+    "time": "2026-12-09T03:27:30.224782"
   },
   {
     "title": "Microsoft Learn profile",
@@ -317,7 +381,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335138"
+    "time": "2026-12-09T03:27:30.224807"
   },
   {
     "title": "Microsoft Learn troubleshooting page",
@@ -325,7 +389,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/support/troubleshooting",
-    "time": "2026-12-08T17:53:48.335173"
+    "time": "2026-12-09T03:27:30.224837"
   },
   {
     "title": "Microsoft Learn profile",
@@ -333,7 +397,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335212"
+    "time": "2026-12-09T03:27:30.224872"
   },
   {
     "title": "Microsoft Learn profile",
@@ -341,7 +405,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335238"
+    "time": "2026-12-09T03:27:30.224897"
   },
   {
     "title": "Microsoft Learn troubleshooting page",
@@ -349,7 +413,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/support/troubleshooting",
-    "time": "2026-12-08T17:53:48.335269"
+    "time": "2026-12-09T03:27:30.224925"
   },
   {
     "title": "Microsoft Learn profile",
@@ -357,7 +421,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335308"
+    "time": "2026-12-09T03:27:30.224958"
   },
   {
     "title": "Microsoft Learn profile",
@@ -365,7 +429,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335336"
+    "time": "2026-12-09T03:27:30.224983"
   },
   {
     "title": "Microsoft Learn troubleshooting page",
@@ -373,7 +437,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/support/troubleshooting",
-    "time": "2026-12-08T17:53:48.335367"
+    "time": "2026-12-09T03:27:30.225009"
   },
   {
     "title": "Microsoft Learn profile",
@@ -381,7 +445,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335405"
+    "time": "2026-12-09T03:27:30.225042"
   },
   {
     "title": "Microsoft Learn profile",
@@ -389,7 +453,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/users/me/settings",
-    "time": "2026-12-08T17:53:48.335431"
+    "time": "2026-12-09T03:27:30.225065"
   },
   {
     "title": "Your Privacy Choices",
@@ -397,7 +461,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://aka.ms/yourcaliforniaprivacychoices",
-    "time": "2026-12-08T17:53:48.335467"
+    "time": "2026-12-09T03:27:30.225101"
   },
   {
     "title": "Previous Versions",
@@ -405,7 +469,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/previous-versions/",
-    "time": "2026-12-08T17:53:48.335491"
+    "time": "2026-12-09T03:27:30.225127"
   },
   {
     "title": "Consumer Health Privacy",
@@ -413,15 +477,15 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?linkid=2259814",
-    "time": "2026-12-08T17:53:48.335518"
+    "time": "2026-12-09T03:27:30.225153"
   },
   {
-    "title": "This is the Trace Id: 8abe3ad38cf4fa1337d663b6825100d4",
+    "title": "This is the Trace Id: 429f271e51cc0979ca14be94f8810e6a",
     "source": "Web: Microsoft Virtual Training Days",
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.276029"
+    "time": "2026-12-09T03:27:38.159610"
   },
   {
     "title": "Skip to main content",
@@ -429,7 +493,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd#mainContent",
-    "time": "2026-12-08T17:53:59.276109"
+    "time": "2026-12-09T03:27:38.159690"
   },
   {
     "title": "Microsoft events",
@@ -437,7 +501,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events",
-    "time": "2026-12-08T17:53:59.276137"
+    "time": "2026-12-09T03:27:38.159715"
   },
   {
     "title": "Microsoft events",
@@ -445,7 +509,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.276155"
+    "time": "2026-12-09T03:27:38.159732"
   },
   {
     "title": "Microsoft Ignite",
@@ -453,7 +517,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://ignite.microsoft.com/home",
-    "time": "2026-12-08T17:53:59.276174"
+    "time": "2026-12-09T03:27:38.159750"
   },
   {
     "title": "Microsoft Frontier Tour",
@@ -461,7 +525,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://frontiertour.microsoft.com/flow/microsoft/tour/globallanding/page/globalhome",
-    "time": "2026-12-08T17:53:59.276201"
+    "time": "2026-12-09T03:27:38.159777"
   },
   {
     "title": "Microsoft Build",
@@ -469,7 +533,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://build.microsoft.com/home",
-    "time": "2026-12-08T17:53:59.276219"
+    "time": "2026-12-09T03:27:38.159794"
   },
   {
     "title": "Microsoft Agent-a-Thon",
@@ -477,7 +541,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon",
-    "time": "2026-12-08T17:53:59.276252"
+    "time": "2026-12-09T03:27:38.159820"
   },
   {
     "title": "Microsoft Frontier Transformation Summit",
@@ -485,7 +549,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/local-events/microsoft-frontier-transformation-week",
-    "time": "2026-12-08T17:53:59.276283"
+    "time": "2026-12-09T03:27:38.159854"
   },
   {
     "title": "Microsoft Discovery Sessions",
@@ -493,7 +557,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/flow/microsoft/microsoftds/registration/page/landing?tab.deliverymethod=deliverymethod_live",
-    "time": "2026-12-08T17:53:59.276316"
+    "time": "2026-12-09T03:27:38.159887"
   },
   {
     "title": "In a Day Workshops",
@@ -501,7 +565,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/category/microsoft-in-a-day-workshops",
-    "time": "2026-12-08T17:53:59.276341"
+    "time": "2026-12-09T03:27:38.159910"
   },
   {
     "title": "Industry events",
@@ -509,7 +573,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/category/industry-events",
-    "time": "2026-12-08T17:53:59.276362"
+    "time": "2026-12-09T03:27:38.159930"
   },
   {
     "title": "Browse all events",
@@ -517,7 +581,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:53:59.276383"
+    "time": "2026-12-09T03:27:38.159952"
   },
   {
     "title": "Business applications",
@@ -525,7 +589,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Abusiness-applications",
-    "time": "2026-12-08T17:53:59.276412"
+    "time": "2026-12-09T03:27:38.159981"
   },
   {
     "title": "Data and analytics",
@@ -533,7 +597,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Adata-and-analytics",
-    "time": "2026-12-08T17:53:59.276438"
+    "time": "2026-12-09T03:27:38.160007"
   },
   {
     "title": "Developer tools",
@@ -541,7 +605,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Adeveloper-tools",
-    "time": "2026-12-08T17:53:59.276461"
+    "time": "2026-12-09T03:27:38.160028"
   },
   {
     "title": "Industry focused",
@@ -549,7 +613,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Aindustry-focused",
-    "time": "2026-12-08T17:53:59.276488"
+    "time": "2026-12-09T03:27:38.160053"
   },
   {
     "title": "Microsoft Copilot",
@@ -557,7 +621,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-copilot",
-    "time": "2026-12-08T17:53:59.276527"
+    "time": "2026-12-09T03:27:38.160088"
   },
   {
     "title": "Microsoft Fabric",
@@ -565,7 +629,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-fabric",
-    "time": "2026-12-08T17:53:59.276550"
+    "time": "2026-12-09T03:27:38.160109"
   },
   {
     "title": "Microsoft Power Platform",
@@ -573,7 +637,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-power-platform",
-    "time": "2026-12-08T17:53:59.276577"
+    "time": "2026-12-09T03:27:38.160135"
   },
   {
     "title": "Microsoft Security",
@@ -581,7 +645,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-security",
-    "time": "2026-12-08T17:53:59.276600"
+    "time": "2026-12-09T03:27:38.160158"
   },
   {
     "title": "Decision-makers",
@@ -589,7 +653,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Adecision-makers",
-    "time": "2026-12-08T17:53:59.276632"
+    "time": "2026-12-09T03:27:38.160188"
   },
   {
     "title": "IT professionals",
@@ -597,7 +661,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Ait-professionals",
-    "time": "2026-12-08T17:53:59.276669"
+    "time": "2026-12-09T03:27:38.160212"
   },
   {
     "title": "Students and education",
@@ -605,7 +669,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Astudents-and-education",
-    "time": "2026-12-08T17:53:59.276698"
+    "time": "2026-12-09T03:27:38.160240"
   },
   {
     "title": "Other professionals",
@@ -613,7 +677,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Aother-professionals",
-    "time": "2026-12-08T17:53:59.276723"
+    "time": "2026-12-09T03:27:38.160265"
   },
   {
     "title": "Code of conduct",
@@ -621,7 +685,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/code-of-conduct",
-    "time": "2026-12-08T17:53:59.276746"
+    "time": "2026-12-09T03:27:38.160285"
   },
   {
     "title": "Microsoft Learn",
@@ -629,7 +693,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/",
-    "time": "2026-12-08T17:53:59.276765"
+    "time": "2026-12-09T03:27:38.160302"
   },
   {
     "title": "Become a partner",
@@ -637,7 +701,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://sponsor.microsoft.com/",
-    "time": "2026-12-08T17:53:59.276787"
+    "time": "2026-12-09T03:27:38.160319"
   },
   {
     "title": "Search all events",
@@ -645,7 +709,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:53:59.276807"
+    "time": "2026-12-09T03:27:38.160341"
   },
   {
     "title": "Microsoft Security",
@@ -653,7 +717,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/security",
-    "time": "2026-12-08T17:53:59.276825"
+    "time": "2026-12-09T03:27:38.160358"
   },
   {
     "title": "Microsoft Teams",
@@ -661,7 +725,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
-    "time": "2026-12-08T17:53:59.276852"
+    "time": "2026-12-09T03:27:38.160382"
   },
   {
     "title": "Microsoft HoloLens",
@@ -669,7 +733,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/hololens",
-    "time": "2026-12-08T17:53:59.276878"
+    "time": "2026-12-09T03:27:38.160405"
   },
   {
     "title": "Quantum computing",
@@ -677,7 +741,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://azure.microsoft.com/en-us/solutions/quantum-computing/",
-    "time": "2026-12-08T17:53:59.276902"
+    "time": "2026-12-09T03:27:38.160426"
   },
   {
     "title": "Financial services",
@@ -685,7 +749,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/industry/financial-services/banking",
-    "time": "2026-12-08T17:53:59.276930"
+    "time": "2026-12-09T03:27:38.160451"
   },
   {
     "title": "Become a partner",
@@ -693,7 +757,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://partner.microsoft.com/en-US/membership/cloud-solution-provider",
-    "time": "2026-12-08T17:53:59.276961"
+    "time": "2026-12-09T03:27:38.160478"
   },
   {
     "title": "Partner Network",
@@ -701,7 +765,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://partner.microsoft.com/en-us/membership",
-    "time": "2026-12-08T17:53:59.276979"
+    "time": "2026-12-09T03:27:38.160494"
   },
   {
     "title": "Microsoft Marketplace",
@@ -709,7 +773,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://marketplace.microsoft.com?icid=DSM_AllCommercial_Marketplace&ocid=cmm3c8ee9bs",
-    "time": "2026-12-08T17:53:59.277002"
+    "time": "2026-12-09T03:27:38.160517"
   },
   {
     "title": "Software companies",
@@ -717,7 +781,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/software-development-companies?icid=DSM_AllCommercial_SoftwareCompanies&ocid=cmm3c8ee9bs",
-    "time": "2026-12-08T17:53:59.277029"
+    "time": "2026-12-09T03:27:38.160542"
   },
   {
     "title": "Microsoft Advertising",
@@ -725,7 +789,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://about.ads.microsoft.com/en-us?s_cid=dig-src_uhfcomm",
-    "time": "2026-12-08T17:53:59.277053"
+    "time": "2026-12-09T03:27:38.160565"
   },
   {
     "title": "Developer Center",
@@ -733,7 +797,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/",
-    "time": "2026-12-08T17:53:59.277070"
+    "time": "2026-12-09T03:27:38.160582"
   },
   {
     "title": "Microsoft Learn",
@@ -741,7 +805,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/",
-    "time": "2026-12-08T17:53:59.277093"
+    "time": "2026-12-09T03:27:38.160610"
   },
   {
     "title": "Microsoft Research",
@@ -749,7 +813,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/research/",
-    "time": "2026-12-08T17:53:59.277112"
+    "time": "2026-12-09T03:27:38.160631"
   },
   {
     "title": "Innovation unlocked at Microsoft Ignite: Nov 17-20, 2026.",
@@ -757,7 +821,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277144"
+    "time": "2026-12-09T03:27:38.160662"
   },
   {
     "title": "Watch the keynote",
@@ -765,7 +829,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?LinkId=2385238&clcid=0x409&culture=en-us&country=us",
-    "time": "2026-12-08T17:53:59.277168"
+    "time": "2026-12-09T03:27:38.160685"
   },
   {
     "title": "Expand your network.Grow your knowledge.",
@@ -773,7 +837,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277196"
+    "time": "2026-12-09T03:27:38.160711"
   },
   {
     "title": "Explore all events",
@@ -781,7 +845,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:53:59.277242"
+    "time": "2026-12-09T03:27:38.160757"
   },
   {
     "title": "Explore all events",
@@ -789,7 +853,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277270"
+    "time": "2026-12-09T03:27:38.160778"
   },
   {
     "title": "Featured events",
@@ -797,7 +861,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd#featuredevents",
-    "time": "2026-12-08T17:53:59.277354"
+    "time": "2026-12-09T03:27:38.160848"
   },
   {
     "title": "Featured events",
@@ -805,7 +869,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277374"
+    "time": "2026-12-09T03:27:38.160866"
   },
   {
     "title": "Events by category",
@@ -813,7 +877,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd#eventsbycategory",
-    "time": "2026-12-08T17:53:59.277416"
+    "time": "2026-12-09T03:27:38.160902"
   },
   {
     "title": "Events by category",
@@ -821,7 +885,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277437"
+    "time": "2026-12-09T03:27:38.160921"
   },
   {
     "title": "Upcoming events",
@@ -829,7 +893,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd#upcomingevents",
-    "time": "2026-12-08T17:53:59.277473"
+    "time": "2026-12-09T03:27:38.160953"
   },
   {
     "title": "Upcoming events",
@@ -837,7 +901,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277493"
+    "time": "2026-12-09T03:27:38.160970"
   },
   {
     "title": "Industry events",
@@ -845,7 +909,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd#industryevents",
-    "time": "2026-12-08T17:53:59.277528"
+    "time": "2026-12-09T03:27:38.161002"
   },
   {
     "title": "Industry events",
@@ -853,7 +917,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277547"
+    "time": "2026-12-09T03:27:38.161018"
   },
   {
     "title": "Additional learning",
@@ -861,7 +925,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd#additionallearning",
-    "time": "2026-12-08T17:53:59.277586"
+    "time": "2026-12-09T03:27:38.161057"
   },
   {
     "title": "Additional learning",
@@ -869,7 +933,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277608"
+    "time": "2026-12-09T03:27:38.161076"
   },
   {
     "title": "Browse all events",
@@ -877,7 +941,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:53:59.277663"
+    "time": "2026-12-09T03:27:38.161118"
   },
   {
     "title": "Browse all events",
@@ -885,7 +949,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277681"
+    "time": "2026-12-09T03:27:38.161133"
   },
   {
     "title": "Discover events tailored to you",
@@ -893,7 +957,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277705"
+    "time": "2026-12-09T03:27:38.161156"
   },
   {
     "title": "Business applications",
@@ -901,7 +965,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277731"
+    "time": "2026-12-09T03:27:38.161177"
   },
   {
     "title": "Data and analytics",
@@ -909,7 +973,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277754"
+    "time": "2026-12-09T03:27:38.161198"
   },
   {
     "title": "Developer tools",
@@ -917,7 +981,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277772"
+    "time": "2026-12-09T03:27:38.161214"
   },
   {
     "title": "Decision-makers",
@@ -925,7 +989,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277799"
+    "time": "2026-12-09T03:27:38.161236"
   },
   {
     "title": "IT professionals",
@@ -933,7 +997,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277824"
+    "time": "2026-12-09T03:27:38.161257"
   },
   {
     "title": "Stay ahead of the curve",
@@ -941,7 +1005,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277882"
+    "time": "2026-12-09T03:27:38.161309"
   },
   {
     "title": "Microsoft Ignite 2026",
@@ -949,7 +1013,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277906"
+    "time": "2026-12-09T03:27:38.161329"
   },
   {
     "title": "Watch the keynote",
@@ -957,7 +1021,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?LinkId=2386264&clcid=0x409&culture=en-us&country=us",
-    "time": "2026-12-08T17:53:59.277932"
+    "time": "2026-12-09T03:27:38.161354"
   },
   {
     "title": "Watch the keynote",
@@ -965,7 +1029,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277950"
+    "time": "2026-12-09T03:27:38.161371"
   },
   {
     "title": "Microsoft Frontier Transformation Summit",
@@ -973,7 +1037,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277975"
+    "time": "2026-12-09T03:27:38.161395"
   },
   {
     "title": "Microsoft Frontier Transformation Summit",
@@ -981,7 +1045,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.277996"
+    "time": "2026-12-09T03:27:38.161416"
   },
   {
     "title": "Registration and details",
@@ -989,7 +1053,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?LinkId=2390132&clcid=0x409&culture=en-us&country=us",
-    "time": "2026-12-08T17:53:59.278025"
+    "time": "2026-12-09T03:27:38.161442"
   },
   {
     "title": "Registration and details",
@@ -997,7 +1061,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278044"
+    "time": "2026-12-09T03:27:38.161459"
   },
   {
     "title": "Microsoft Discovery Sessions",
@@ -1005,7 +1069,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278068"
+    "time": "2026-12-09T03:27:38.161482"
   },
   {
     "title": "Microsoft Discovery Sessions",
@@ -1013,7 +1077,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278087"
+    "time": "2026-12-09T03:27:38.161500"
   },
   {
     "title": "Pursue your interests",
@@ -1021,7 +1085,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278115"
+    "time": "2026-12-09T03:27:38.161525"
   },
   {
     "title": "Decision-makers",
@@ -1029,7 +1093,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278272"
+    "time": "2026-12-09T03:27:38.161706"
   },
   {
     "title": "Decision-makers",
@@ -1037,7 +1101,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278290"
+    "time": "2026-12-09T03:27:38.161723"
   },
   {
     "title": "Explore related events",
@@ -1045,7 +1109,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Adecision-makers&scenario=events",
-    "time": "2026-12-08T17:53:59.278321"
+    "time": "2026-12-09T03:27:38.161757"
   },
   {
     "title": "Explore related events",
@@ -1053,7 +1117,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278343"
+    "time": "2026-12-09T03:27:38.161777"
   },
   {
     "title": "Explore related events",
@@ -1061,7 +1125,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Adevelopers&scenario=events",
-    "time": "2026-12-08T17:53:59.278376"
+    "time": "2026-12-09T03:27:38.161807"
   },
   {
     "title": "Explore related events",
@@ -1069,7 +1133,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278396"
+    "time": "2026-12-09T03:27:38.161825"
   },
   {
     "title": "Explore related events",
@@ -1077,7 +1141,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Aexecutives&scenario=events",
-    "time": "2026-12-08T17:53:59.278428"
+    "time": "2026-12-09T03:27:38.161853"
   },
   {
     "title": "Explore related events",
@@ -1085,7 +1149,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278448"
+    "time": "2026-12-09T03:27:38.161870"
   },
   {
     "title": "IT professionals",
@@ -1093,7 +1157,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278466"
+    "time": "2026-12-09T03:27:38.161888"
   },
   {
     "title": "IT professionals",
@@ -1101,7 +1165,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278484"
+    "time": "2026-12-09T03:27:38.161902"
   },
   {
     "title": "Explore related events",
@@ -1109,7 +1173,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Ait-professionals&scenario=events",
-    "time": "2026-12-08T17:53:59.278512"
+    "time": "2026-12-09T03:27:38.161929"
   },
   {
     "title": "Explore related events",
@@ -1117,7 +1181,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278531"
+    "time": "2026-12-09T03:27:38.161946"
   },
   {
     "title": "Explore related events",
@@ -1125,7 +1189,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Apartners&scenario=events",
-    "time": "2026-12-08T17:53:59.278563"
+    "time": "2026-12-09T03:27:38.161974"
   },
   {
     "title": "Explore related events",
@@ -1133,7 +1197,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278584"
+    "time": "2026-12-09T03:27:38.161991"
   },
   {
     "title": "Students and education",
@@ -1141,7 +1205,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278606"
+    "time": "2026-12-09T03:27:38.162011"
   },
   {
     "title": "Students and education",
@@ -1149,7 +1213,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278624"
+    "time": "2026-12-09T03:27:38.162027"
   },
   {
     "title": "Explore related events",
@@ -1157,7 +1221,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Astudents-and-education&scenario=events",
-    "time": "2026-12-08T17:53:59.278659"
+    "time": "2026-12-09T03:27:38.162052"
   },
   {
     "title": "Explore related events",
@@ -1165,7 +1229,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278679"
+    "time": "2026-12-09T03:27:38.162069"
   },
   {
     "title": "Other professionals",
@@ -1173,7 +1237,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278699"
+    "time": "2026-12-09T03:27:38.162088"
   },
   {
     "title": "Other professionals",
@@ -1181,7 +1245,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278717"
+    "time": "2026-12-09T03:27:38.162103"
   },
   {
     "title": "Explore related events",
@@ -1189,7 +1253,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Aother-professionals&scenario=events",
-    "time": "2026-12-08T17:53:59.278744"
+    "time": "2026-12-09T03:27:38.162127"
   },
   {
     "title": "Explore related events",
@@ -1197,7 +1261,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.278763"
+    "time": "2026-12-09T03:27:38.162146"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -1205,7 +1269,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:53:59.278799"
+    "time": "2026-12-09T03:27:38.162179"
   },
   {
     "title": "Explore related events",
@@ -1213,7 +1277,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Aai&scenario=events",
-    "time": "2026-12-08T17:53:59.279014"
+    "time": "2026-12-09T03:27:38.162369"
   },
   {
     "title": "Explore related events",
@@ -1221,7 +1285,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279035"
+    "time": "2026-12-09T03:27:38.162388"
   },
   {
     "title": "Business applications",
@@ -1229,7 +1293,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279055"
+    "time": "2026-12-09T03:27:38.162408"
   },
   {
     "title": "Business applications",
@@ -1237,7 +1301,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279073"
+    "time": "2026-12-09T03:27:38.162425"
   },
   {
     "title": "Explore related events",
@@ -1245,7 +1309,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Abusiness-applications&scenario=events",
-    "time": "2026-12-08T17:53:59.279101"
+    "time": "2026-12-09T03:27:38.162450"
   },
   {
     "title": "Explore related events",
@@ -1253,7 +1317,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279122"
+    "time": "2026-12-09T03:27:38.162467"
   },
   {
     "title": "Explore related events",
@@ -1261,7 +1325,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Acloud-platform&scenario=events",
-    "time": "2026-12-08T17:53:59.279156"
+    "time": "2026-12-09T03:27:38.162496"
   },
   {
     "title": "Explore related events",
@@ -1269,7 +1333,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279176"
+    "time": "2026-12-09T03:27:38.162515"
   },
   {
     "title": "Data and analytics",
@@ -1277,7 +1341,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279196"
+    "time": "2026-12-09T03:27:38.162533"
   },
   {
     "title": "Data and analytics",
@@ -1285,7 +1349,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279213"
+    "time": "2026-12-09T03:27:38.162548"
   },
   {
     "title": "Explore related events",
@@ -1293,7 +1357,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adata-and-analytics&scenario=events",
-    "time": "2026-12-08T17:53:59.279240"
+    "time": "2026-12-09T03:27:38.162573"
   },
   {
     "title": "Explore related events",
@@ -1301,7 +1365,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279259"
+    "time": "2026-12-09T03:27:38.162590"
   },
   {
     "title": "Developer tools",
@@ -1309,7 +1373,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279278"
+    "time": "2026-12-09T03:27:38.162615"
   },
   {
     "title": "Developer tools",
@@ -1317,7 +1381,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279294"
+    "time": "2026-12-09T03:27:38.162633"
   },
   {
     "title": "Explore related events",
@@ -1325,7 +1389,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adeveloper-tools&scenario=events",
-    "time": "2026-12-08T17:53:59.279320"
+    "time": "2026-12-09T03:27:38.162658"
   },
   {
     "title": "Explore related events",
@@ -1333,7 +1397,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279340"
+    "time": "2026-12-09T03:27:38.162676"
   },
   {
     "title": "Explore related events",
@@ -1341,7 +1405,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adevices&scenario=events",
-    "time": "2026-12-08T17:53:59.279371"
+    "time": "2026-12-09T03:27:38.162703"
   },
   {
     "title": "Explore related events",
@@ -1349,7 +1413,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279392"
+    "time": "2026-12-09T03:27:38.162722"
   },
   {
     "title": "Industry focused",
@@ -1357,7 +1421,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279412"
+    "time": "2026-12-09T03:27:38.162740"
   },
   {
     "title": "Industry focused",
@@ -1365,7 +1429,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279429"
+    "time": "2026-12-09T03:27:38.162754"
   },
   {
     "title": "Explore related events",
@@ -1373,7 +1437,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Aindustry-focused&scenario=events",
-    "time": "2026-12-08T17:53:59.279456"
+    "time": "2026-12-09T03:27:38.162779"
   },
   {
     "title": "Explore related events",
@@ -1381,7 +1445,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279476"
+    "time": "2026-12-09T03:27:38.162796"
   },
   {
     "title": "Explore related events",
@@ -1389,7 +1453,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Ainfrastructure&scenario=events",
-    "time": "2026-12-08T17:53:59.279506"
+    "time": "2026-12-09T03:27:38.162822"
   },
   {
     "title": "Explore related events",
@@ -1397,7 +1461,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279525"
+    "time": "2026-12-09T03:27:38.162839"
   },
   {
     "title": "Explore related events",
@@ -1405,7 +1469,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Aproductivity&scenario=events",
-    "time": "2026-12-08T17:53:59.279557"
+    "time": "2026-12-09T03:27:38.162868"
   },
   {
     "title": "Explore related events",
@@ -1413,7 +1477,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279577"
+    "time": "2026-12-09T03:27:38.162885"
   },
   {
     "title": "Explore related events",
@@ -1421,7 +1485,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Asecurity&scenario=events",
-    "time": "2026-12-08T17:53:59.279607"
+    "time": "2026-12-09T03:27:38.162913"
   },
   {
     "title": "Explore related events",
@@ -1429,7 +1493,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279627"
+    "time": "2026-12-09T03:27:38.162930"
   },
   {
     "title": "Explore related events",
@@ -1437,7 +1501,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Asustainability&scenario=events",
-    "time": "2026-12-08T17:53:59.279665"
+    "time": "2026-12-09T03:27:38.162957"
   },
   {
     "title": "Explore related events",
@@ -1445,7 +1509,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279685"
+    "time": "2026-12-09T03:27:38.162974"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -1453,7 +1517,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:53:59.279713"
+    "time": "2026-12-09T03:27:38.163004"
   },
   {
     "title": "Explore related events",
@@ -1461,7 +1525,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Aazure&scenario=events",
-    "time": "2026-12-08T17:53:59.279912"
+    "time": "2026-12-09T03:27:38.163185"
   },
   {
     "title": "Explore related events",
@@ -1469,7 +1533,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279933"
+    "time": "2026-12-09T03:27:38.163204"
   },
   {
     "title": "Explore related events",
@@ -1477,7 +1541,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Adynamics-365&scenario=events",
-    "time": "2026-12-08T17:53:59.279965"
+    "time": "2026-12-09T03:27:38.163232"
   },
   {
     "title": "Explore related events",
@@ -1485,7 +1549,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.279985"
+    "time": "2026-12-09T03:27:38.163251"
   },
   {
     "title": "Explore related events",
@@ -1493,7 +1557,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-365&scenario=events",
-    "time": "2026-12-08T17:53:59.280016"
+    "time": "2026-12-09T03:27:38.163278"
   },
   {
     "title": "Explore related events",
@@ -1501,7 +1565,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280035"
+    "time": "2026-12-09T03:27:38.163296"
   },
   {
     "title": "Copilot and Agents",
@@ -1509,7 +1573,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280054"
+    "time": "2026-12-09T03:27:38.163315"
   },
   {
     "title": "Copilot and Agents",
@@ -1517,7 +1581,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280072"
+    "time": "2026-12-09T03:27:38.163331"
   },
   {
     "title": "Explore related events",
@@ -1525,7 +1589,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-copilot&scenario=events",
-    "time": "2026-12-08T17:53:59.280101"
+    "time": "2026-12-09T03:27:38.163355"
   },
   {
     "title": "Explore related events",
@@ -1533,7 +1597,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280121"
+    "time": "2026-12-09T03:27:38.163377"
   },
   {
     "title": "Microsoft Fabric",
@@ -1541,7 +1605,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280139"
+    "time": "2026-12-09T03:27:38.163394"
   },
   {
     "title": "Microsoft Fabric",
@@ -1549,7 +1613,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280156"
+    "time": "2026-12-09T03:27:38.163409"
   },
   {
     "title": "Explore related events",
@@ -1557,7 +1621,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-fabric&scenario=events",
-    "time": "2026-12-08T17:53:59.280183"
+    "time": "2026-12-09T03:27:38.163433"
   },
   {
     "title": "Explore related events",
@@ -1565,7 +1629,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280203"
+    "time": "2026-12-09T03:27:38.163450"
   },
   {
     "title": "Explore related events",
@@ -1573,7 +1637,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-power-platform&scenario=events%20",
-    "time": "2026-12-08T17:53:59.280240"
+    "time": "2026-12-09T03:27:38.163479"
   },
   {
     "title": "Explore related events",
@@ -1581,7 +1645,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280260"
+    "time": "2026-12-09T03:27:38.163498"
   },
   {
     "title": "Microsoft Security",
@@ -1589,7 +1653,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280279"
+    "time": "2026-12-09T03:27:38.163515"
   },
   {
     "title": "Microsoft Security",
@@ -1597,7 +1661,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280296"
+    "time": "2026-12-09T03:27:38.163531"
   },
   {
     "title": "Explore related events",
@@ -1605,7 +1669,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-security&scenario=events",
-    "time": "2026-12-08T17:53:59.280324"
+    "time": "2026-12-09T03:27:38.163555"
   },
   {
     "title": "Explore related events",
@@ -1613,7 +1677,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280343"
+    "time": "2026-12-09T03:27:38.163572"
   },
   {
     "title": "Explore related events",
@@ -1621,7 +1685,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Apower-bi&scenario=events",
-    "time": "2026-12-08T17:53:59.280373"
+    "time": "2026-12-09T03:27:38.163607"
   },
   {
     "title": "Explore related events",
@@ -1629,7 +1693,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280393"
+    "time": "2026-12-09T03:27:38.163628"
   },
   {
     "title": "Explore related events",
@@ -1637,7 +1701,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Asurface&scenario=events",
-    "time": "2026-12-08T17:53:59.280424"
+    "time": "2026-12-09T03:27:38.163655"
   },
   {
     "title": "Explore related events",
@@ -1645,7 +1709,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280443"
+    "time": "2026-12-09T03:27:38.163672"
   },
   {
     "title": "Explore related events",
@@ -1653,7 +1717,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Awindows&scenario=events",
-    "time": "2026-12-08T17:53:59.280474"
+    "time": "2026-12-09T03:27:38.163698"
   },
   {
     "title": "Explore related events",
@@ -1661,7 +1725,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280494"
+    "time": "2026-12-09T03:27:38.163715"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -1669,7 +1733,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:53:59.280522"
+    "time": "2026-12-09T03:27:38.163745"
   },
   {
     "title": "Join an event at your next earliest opportunity",
@@ -1677,7 +1741,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280551"
+    "time": "2026-12-09T03:27:38.163774"
   },
   {
     "title": "Developer tools",
@@ -1685,7 +1749,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280573"
+    "time": "2026-12-09T03:27:38.163794"
   },
   {
     "title": "View all AI events",
@@ -1693,7 +1757,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?&filters=topic%3Aai&scenario=events",
-    "time": "2026-12-08T17:53:59.280737"
+    "time": "2026-12-09T03:27:38.163932"
   },
   {
     "title": "View all AI events",
@@ -1701,7 +1765,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280757"
+    "time": "2026-12-09T03:27:38.163950"
   },
   {
     "title": "Registration and details",
@@ -1709,7 +1773,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280794"
+    "time": "2026-12-09T03:27:38.163988"
   },
   {
     "title": "Registration and details",
@@ -1717,7 +1781,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280814"
+    "time": "2026-12-09T03:27:38.164006"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -1725,7 +1789,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280844"
+    "time": "2026-12-09T03:27:38.164029"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -1733,7 +1797,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280865"
+    "time": "2026-12-09T03:27:38.164049"
   },
   {
     "title": "Watch on demand",
@@ -1741,7 +1805,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280896"
+    "time": "2026-12-09T03:27:38.164076"
   },
   {
     "title": "Watch on demand",
@@ -1749,7 +1813,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280916"
+    "time": "2026-12-09T03:27:38.164095"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -1757,7 +1821,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280937"
+    "time": "2026-12-09T03:27:38.164113"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -1765,7 +1829,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280955"
+    "time": "2026-12-09T03:27:38.164129"
   },
   {
     "title": "Watch on demand",
@@ -1773,7 +1837,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.280982"
+    "time": "2026-12-09T03:27:38.164152"
   },
   {
     "title": "Watch on demand",
@@ -1781,7 +1845,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281002"
+    "time": "2026-12-09T03:27:38.164169"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -1789,7 +1853,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281028"
+    "time": "2026-12-09T03:27:38.164193"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -1797,7 +1861,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281049"
+    "time": "2026-12-09T03:27:38.164216"
   },
   {
     "title": "Watch on demand",
@@ -1805,7 +1869,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281077"
+    "time": "2026-12-09T03:27:38.164238"
   },
   {
     "title": "Watch on demand",
@@ -1813,7 +1877,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281097"
+    "time": "2026-12-09T03:27:38.164255"
   },
   {
     "title": "Productivity, Security, and Data Protection",
@@ -1821,7 +1885,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281122"
+    "time": "2026-12-09T03:27:38.164280"
   },
   {
     "title": "Productivity, Security, and Data Protection",
@@ -1829,7 +1893,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281144"
+    "time": "2026-12-09T03:27:38.164300"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -1837,7 +1901,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:53:59.281173"
+    "time": "2026-12-09T03:27:38.164328"
   },
   {
     "title": "View all Developer tools events",
@@ -1845,7 +1909,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adeveloper-tools&scenario=events",
-    "time": "2026-12-08T17:53:59.281307"
+    "time": "2026-12-09T03:27:38.164446"
   },
   {
     "title": "View all Developer tools events",
@@ -1853,7 +1917,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281328"
+    "time": "2026-12-09T03:27:38.164465"
   },
   {
     "title": "Registration and details",
@@ -1861,7 +1925,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281365"
+    "time": "2026-12-09T03:27:38.164498"
   },
   {
     "title": "Registration and details",
@@ -1869,7 +1933,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281385"
+    "time": "2026-12-09T03:27:38.164515"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -1877,7 +1941,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281409"
+    "time": "2026-12-09T03:27:38.164537"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -1885,7 +1949,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281431"
+    "time": "2026-12-09T03:27:38.164555"
   },
   {
     "title": "Watch on demand",
@@ -1893,7 +1957,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281457"
+    "time": "2026-12-09T03:27:38.164580"
   },
   {
     "title": "Watch on demand",
@@ -1901,7 +1965,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281474"
+    "time": "2026-12-09T03:27:38.164594"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -1909,7 +1973,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281497"
+    "time": "2026-12-09T03:27:38.164628"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -1917,7 +1981,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281517"
+    "time": "2026-12-09T03:27:38.164647"
   },
   {
     "title": "Watch on demand",
@@ -1925,7 +1989,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281542"
+    "time": "2026-12-09T03:27:38.164672"
   },
   {
     "title": "Watch on demand",
@@ -1933,7 +1997,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281559"
+    "time": "2026-12-09T03:27:38.164686"
   },
   {
     "title": "Exploring Identity and Access Management",
@@ -1941,7 +2005,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281584"
+    "time": "2026-12-09T03:27:38.164710"
   },
   {
     "title": "Exploring Identity and Access Management",
@@ -1949,7 +2013,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281605"
+    "time": "2026-12-09T03:27:38.164730"
   },
   {
     "title": "Watch on demand",
@@ -1957,7 +2021,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281631"
+    "time": "2026-12-09T03:27:38.164752"
   },
   {
     "title": "Watch on demand",
@@ -1965,7 +2029,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281654"
+    "time": "2026-12-09T03:27:38.164766"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -1973,7 +2037,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:53:59.281682"
+    "time": "2026-12-09T03:27:38.164793"
   },
   {
     "title": "View all Security events",
@@ -1981,7 +2045,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Asecurity&scenario=events",
-    "time": "2026-12-08T17:53:59.281809"
+    "time": "2026-12-09T03:27:38.164907"
   },
   {
     "title": "View all Security events",
@@ -1989,7 +2053,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281829"
+    "time": "2026-12-09T03:27:38.164927"
   },
   {
     "title": "Registration and details",
@@ -1997,7 +2061,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281865"
+    "time": "2026-12-09T03:27:38.164959"
   },
   {
     "title": "Registration and details",
@@ -2005,7 +2069,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281883"
+    "time": "2026-12-09T03:27:38.164976"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -2013,7 +2077,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281907"
+    "time": "2026-12-09T03:27:38.164998"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -2021,7 +2085,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281927"
+    "time": "2026-12-09T03:27:38.165016"
   },
   {
     "title": "Watch on demand",
@@ -2029,7 +2093,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281953"
+    "time": "2026-12-09T03:27:38.165040"
   },
   {
     "title": "Watch on demand",
@@ -2037,7 +2101,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281971"
+    "time": "2026-12-09T03:27:38.165054"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -2045,7 +2109,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.281995"
+    "time": "2026-12-09T03:27:38.165079"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -2053,7 +2117,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282015"
+    "time": "2026-12-09T03:27:38.165098"
   },
   {
     "title": "Watch on demand",
@@ -2061,7 +2125,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282041"
+    "time": "2026-12-09T03:27:38.165120"
   },
   {
     "title": "Watch on demand",
@@ -2069,7 +2133,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282056"
+    "time": "2026-12-09T03:27:38.165134"
   },
   {
     "title": "Exploring Identity and Access Management",
@@ -2077,7 +2141,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282081"
+    "time": "2026-12-09T03:27:38.165157"
   },
   {
     "title": "Exploring Identity and Access Management",
@@ -2085,7 +2149,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282101"
+    "time": "2026-12-09T03:27:38.165176"
   },
   {
     "title": "Watch on demand",
@@ -2093,7 +2157,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282126"
+    "time": "2026-12-09T03:27:38.165200"
   },
   {
     "title": "Watch on demand",
@@ -2101,7 +2165,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282142"
+    "time": "2026-12-09T03:27:38.165215"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -2109,7 +2173,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:53:59.282168"
+    "time": "2026-12-09T03:27:38.165241"
   },
   {
     "title": "Join us at an upcoming industry event",
@@ -2117,7 +2181,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282197"
+    "time": "2026-12-09T03:27:38.165270"
   },
   {
     "title": "Become a Sponsor",
@@ -2125,7 +2189,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282223"
+    "time": "2026-12-09T03:27:38.165294"
   },
   {
     "title": "Select and plan your next event experience",
@@ -2133,7 +2197,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282256"
+    "time": "2026-12-09T03:27:38.165326"
   },
   {
     "title": "Find events to fit your needs",
@@ -2141,7 +2205,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282279"
+    "time": "2026-12-09T03:27:38.165349"
   },
   {
     "title": "Building a more accessible future",
@@ -2149,7 +2213,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282307"
+    "time": "2026-12-09T03:27:38.165376"
   },
   {
     "title": "Building a more accessible future",
@@ -2157,7 +2221,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282328"
+    "time": "2026-12-09T03:27:38.165397"
   },
   {
     "title": "Microsoft Events Code of Conduct",
@@ -2165,7 +2229,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282362"
+    "time": "2026-12-09T03:27:38.165437"
   },
   {
     "title": "Microsoft Events Code of Conduct",
@@ -2173,7 +2237,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282382"
+    "time": "2026-12-09T03:27:38.165456"
   },
   {
     "title": "Follow Microsoft Events",
@@ -2181,7 +2245,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.282415"
+    "time": "2026-12-09T03:27:38.165487"
   },
   {
     "title": "Surface Laptop Ultra",
@@ -2189,7 +2253,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra",
-    "time": "2026-12-08T17:53:59.282454"
+    "time": "2026-12-09T03:27:38.165523"
   },
   {
     "title": "Surface RTX Spark Dev Box",
@@ -2197,7 +2261,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox",
-    "time": "2026-12-08T17:53:59.282491"
+    "time": "2026-12-09T03:27:38.165556"
   },
   {
     "title": "Explore Copilot",
@@ -2205,7 +2269,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_WhatsNew_Copilot",
-    "time": "2026-12-08T17:53:59.282513"
+    "time": "2026-12-09T03:27:38.165578"
   },
   {
     "title": "Explore Microsoft products",
@@ -2213,7 +2277,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/microsoft-products-and-apps",
-    "time": "2026-12-08T17:53:59.282537"
+    "time": "2026-12-09T03:27:38.165610"
   },
   {
     "title": "Windows 11 apps",
@@ -2221,7 +2285,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps",
-    "time": "2026-12-08T17:53:59.282560"
+    "time": "2026-12-09T03:27:38.165635"
   },
   {
     "title": "Account profile",
@@ -2229,7 +2293,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://account.microsoft.com/",
-    "time": "2026-12-08T17:53:59.282578"
+    "time": "2026-12-09T03:27:38.165651"
   },
   {
     "title": "Download Center",
@@ -2237,7 +2301,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/download",
-    "time": "2026-12-08T17:53:59.282597"
+    "time": "2026-12-09T03:27:38.165668"
   },
   {
     "title": "Microsoft Store support",
@@ -2245,7 +2309,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?linkid=2139749",
-    "time": "2026-12-08T17:53:59.282620"
+    "time": "2026-12-09T03:27:38.165690"
   },
   {
     "title": "Certified Refurbished",
@@ -2253,7 +2317,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/certified-refurbished-products",
-    "time": "2026-12-08T17:53:59.282654"
+    "time": "2026-12-09T03:27:38.165716"
   },
   {
     "title": "Why buy from Microsoft Store",
@@ -2261,7 +2325,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store?icid=DSM_Footer_MicrosoftStore_WhyBuy",
-    "time": "2026-12-08T17:53:59.282685"
+    "time": "2026-12-09T03:27:38.165745"
   },
   {
     "title": "Flexible Payments",
@@ -2269,7 +2333,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc",
-    "time": "2026-12-08T17:53:59.282710"
+    "time": "2026-12-09T03:27:38.165770"
   },
   {
     "title": "Microsoft in education",
@@ -2277,7 +2341,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education",
-    "time": "2026-12-08T17:53:59.282730"
+    "time": "2026-12-09T03:27:38.165790"
   },
   {
     "title": "Devices for education",
@@ -2285,7 +2349,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/devices/overview",
-    "time": "2026-12-08T17:53:59.282752"
+    "time": "2026-12-09T03:27:38.165812"
   },
   {
     "title": "Microsoft Teams for Education",
@@ -2293,7 +2357,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/products/teams",
-    "time": "2026-12-08T17:53:59.282777"
+    "time": "2026-12-09T03:27:38.165836"
   },
   {
     "title": "Microsoft 365 Education",
@@ -2301,7 +2365,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/products/microsoft-365",
-    "time": "2026-12-08T17:53:59.282800"
+    "time": "2026-12-09T03:27:38.165859"
   },
   {
     "title": "How to buy for your school",
@@ -2309,7 +2373,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/education/how-to-buy",
-    "time": "2026-12-08T17:53:59.282824"
+    "time": "2026-12-09T03:27:38.165881"
   },
   {
     "title": "Educator training and development",
@@ -2317,7 +2381,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://education.microsoft.com/",
-    "time": "2026-12-08T17:53:59.282847"
+    "time": "2026-12-09T03:27:38.165902"
   },
   {
     "title": "Deals for students and parents",
@@ -2325,7 +2389,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/education",
-    "time": "2026-12-08T17:53:59.282871"
+    "time": "2026-12-09T03:27:38.165925"
   },
   {
     "title": "AI for education",
@@ -2333,7 +2397,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/ai-in-education",
-    "time": "2026-12-08T17:53:59.282891"
+    "time": "2026-12-09T03:27:38.165945"
   },
   {
     "title": "Microsoft Security",
@@ -2341,7 +2405,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/security",
-    "time": "2026-12-08T17:53:59.282912"
+    "time": "2026-12-09T03:27:38.165965"
   },
   {
     "title": "Microsoft Power Platform",
@@ -2349,7 +2413,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/power-platform",
-    "time": "2026-12-08T17:53:59.282938"
+    "time": "2026-12-09T03:27:38.165990"
   },
   {
     "title": "Microsoft Teams",
@@ -2357,7 +2421,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
-    "time": "2026-12-08T17:53:59.282960"
+    "time": "2026-12-09T03:27:38.166011"
   },
   {
     "title": "Microsoft Copilot",
@@ -2365,7 +2429,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_Business_Copilot",
-    "time": "2026-12-08T17:53:59.282981"
+    "time": "2026-12-09T03:27:38.166032"
   },
   {
     "title": "Microsoft Developer",
@@ -2373,7 +2437,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/",
-    "time": "2026-12-08T17:53:59.283005"
+    "time": "2026-12-09T03:27:38.166054"
   },
   {
     "title": "Microsoft Learn",
@@ -2381,7 +2445,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/",
-    "time": "2026-12-08T17:53:59.283022"
+    "time": "2026-12-09T03:27:38.166069"
   },
   {
     "title": "Support for AI marketplace apps",
@@ -2389,7 +2453,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98",
-    "time": "2026-12-08T17:53:59.283055"
+    "time": "2026-12-09T03:27:38.166102"
   },
   {
     "title": "Microsoft Tech Community",
@@ -2397,7 +2461,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://techcommunity.microsoft.com/",
-    "time": "2026-12-08T17:53:59.283075"
+    "time": "2026-12-09T03:27:38.166121"
   },
   {
     "title": "Microsoft Marketplace",
@@ -2405,7 +2469,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98",
-    "time": "2026-12-08T17:53:59.283098"
+    "time": "2026-12-09T03:27:38.166142"
   },
   {
     "title": "Software companies",
@@ -2413,7 +2477,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98",
-    "time": "2026-12-08T17:53:59.283124"
+    "time": "2026-12-09T03:27:38.166167"
   },
   {
     "title": "About Microsoft",
@@ -2421,7 +2485,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/about",
-    "time": "2026-12-08T17:53:59.283145"
+    "time": "2026-12-09T03:27:38.166186"
   },
   {
     "title": "Privacy at Microsoft",
@@ -2429,7 +2493,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy",
-    "time": "2026-12-08T17:53:59.283170"
+    "time": "2026-12-09T03:27:38.166210"
   },
   {
     "title": "Diversity and inclusion",
@@ -2437,7 +2501,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity",
-    "time": "2026-12-08T17:53:59.283197"
+    "time": "2026-12-09T03:27:38.166235"
   },
   {
     "title": "English (United States)",
@@ -2445,7 +2509,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/locale",
-    "time": "2026-12-08T17:53:59.283222"
+    "time": "2026-12-09T03:27:38.166259"
   },
   {
     "title": "Your Privacy Choices Opt-Out IconYour Privacy Choices",
@@ -2453,7 +2517,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://aka.ms/yourcaliforniaprivacychoices",
-    "time": "2026-12-08T17:53:59.283255"
+    "time": "2026-12-09T03:27:38.166291"
   },
   {
     "title": "Your Privacy Choices",
@@ -2461,7 +2525,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.283276"
+    "time": "2026-12-09T03:27:38.166310"
   },
   {
     "title": "Your Privacy Choices Opt-Out IconYour Privacy Choices",
@@ -2469,7 +2533,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://aka.ms/yourcaliforniaprivacychoices",
-    "time": "2026-12-08T17:53:59.283306"
+    "time": "2026-12-09T03:27:38.166339"
   },
   {
     "title": "Your Privacy Choices",
@@ -2477,7 +2541,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/en-us/mvtd",
-    "time": "2026-12-08T17:53:59.283323"
+    "time": "2026-12-09T03:27:38.166355"
   },
   {
     "title": "Consumer Health Privacy",
@@ -2485,7 +2549,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?linkid=2259814",
-    "time": "2026-12-08T17:53:59.283345"
+    "time": "2026-12-09T03:27:38.166376"
   },
   {
     "title": "Contact Microsoft",
@@ -2493,7 +2557,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://support.microsoft.com/contactus",
-    "time": "2026-12-08T17:53:59.283366"
+    "time": "2026-12-09T03:27:38.166396"
   },
   {
     "title": "Skip to main content",
@@ -2501,7 +2565,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/#mainContent",
-    "time": "2026-12-08T17:54:06.110236"
+    "time": "2026-12-09T03:27:44.693934"
   },
   {
     "title": "Microsoft events",
@@ -2509,7 +2573,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events",
-    "time": "2026-12-08T17:54:06.110274"
+    "time": "2026-12-09T03:27:44.693973"
   },
   {
     "title": "Microsoft Ignite",
@@ -2517,7 +2581,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://ignite.microsoft.com/home",
-    "time": "2026-12-08T17:54:06.110294"
+    "time": "2026-12-09T03:27:44.693993"
   },
   {
     "title": "Microsoft Frontier Tour",
@@ -2525,7 +2589,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://frontiertour.microsoft.com/flow/microsoft/tour/globallanding/page/globalhome",
-    "time": "2026-12-08T17:54:06.110323"
+    "time": "2026-12-09T03:27:44.694020"
   },
   {
     "title": "Microsoft Build",
@@ -2533,7 +2597,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://build.microsoft.com/home",
-    "time": "2026-12-08T17:54:06.110341"
+    "time": "2026-12-09T03:27:44.694040"
   },
   {
     "title": "Microsoft Agent-a-Thon",
@@ -2541,7 +2605,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/local-events/microsoft-agent-a-thon",
-    "time": "2026-12-08T17:54:06.110366"
+    "time": "2026-12-09T03:27:44.694065"
   },
   {
     "title": "Microsoft Frontier Transformation Summit",
@@ -2549,7 +2613,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/local-events/microsoft-frontier-transformation-week",
-    "time": "2026-12-08T17:54:06.110402"
+    "time": "2026-12-09T03:27:44.694096"
   },
   {
     "title": "Microsoft Discovery Sessions",
@@ -2557,7 +2621,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/flow/microsoft/microsoftds/registration/page/landing?tab.deliverymethod=deliverymethod_live",
-    "time": "2026-12-08T17:54:06.110437"
+    "time": "2026-12-09T03:27:44.694133"
   },
   {
     "title": "In a Day Workshops",
@@ -2565,7 +2629,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/category/microsoft-in-a-day-workshops",
-    "time": "2026-12-08T17:54:06.110461"
+    "time": "2026-12-09T03:27:44.694155"
   },
   {
     "title": "Industry events",
@@ -2573,7 +2637,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/category/industry-events",
-    "time": "2026-12-08T17:54:06.110483"
+    "time": "2026-12-09T03:27:44.694176"
   },
   {
     "title": "Browse all events",
@@ -2581,7 +2645,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:54:06.110505"
+    "time": "2026-12-09T03:27:44.694197"
   },
   {
     "title": "Business applications",
@@ -2589,7 +2653,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Abusiness-applications",
-    "time": "2026-12-08T17:54:06.110534"
+    "time": "2026-12-09T03:27:44.694224"
   },
   {
     "title": "Data and analytics",
@@ -2597,7 +2661,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Adata-and-analytics",
-    "time": "2026-12-08T17:54:06.110560"
+    "time": "2026-12-09T03:27:44.694248"
   },
   {
     "title": "Developer tools",
@@ -2605,7 +2669,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Adeveloper-tools",
-    "time": "2026-12-08T17:54:06.110583"
+    "time": "2026-12-09T03:27:44.694270"
   },
   {
     "title": "Industry focused",
@@ -2613,7 +2677,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=topic%3Aindustry-focused",
-    "time": "2026-12-08T17:54:06.110612"
+    "time": "2026-12-09T03:27:44.694295"
   },
   {
     "title": "Microsoft Copilot",
@@ -2621,7 +2685,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-copilot",
-    "time": "2026-12-08T17:54:06.110665"
+    "time": "2026-12-09T03:27:44.694329"
   },
   {
     "title": "Microsoft Fabric",
@@ -2629,7 +2693,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-fabric",
-    "time": "2026-12-08T17:54:06.110688"
+    "time": "2026-12-09T03:27:44.694350"
   },
   {
     "title": "Microsoft Power Platform",
@@ -2637,7 +2701,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-power-platform",
-    "time": "2026-12-08T17:54:06.110716"
+    "time": "2026-12-09T03:27:44.694375"
   },
   {
     "title": "Microsoft Security",
@@ -2645,7 +2709,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=product%3Amicrosoft-security",
-    "time": "2026-12-08T17:54:06.110741"
+    "time": "2026-12-09T03:27:44.694398"
   },
   {
     "title": "Decision-makers",
@@ -2653,7 +2717,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Adecision-makers",
-    "time": "2026-12-08T17:54:06.110772"
+    "time": "2026-12-09T03:27:44.694426"
   },
   {
     "title": "IT professionals",
@@ -2661,7 +2725,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Ait-professionals",
-    "time": "2026-12-08T17:54:06.110800"
+    "time": "2026-12-09T03:27:44.694450"
   },
   {
     "title": "Students and education",
@@ -2669,7 +2733,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Astudents-and-education",
-    "time": "2026-12-08T17:54:06.110829"
+    "time": "2026-12-09T03:27:44.694477"
   },
   {
     "title": "Other professionals",
@@ -2677,7 +2741,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog?filters=audience%3Aother-professionals",
-    "time": "2026-12-08T17:54:06.110854"
+    "time": "2026-12-09T03:27:44.694502"
   },
   {
     "title": "Code of conduct",
@@ -2685,7 +2749,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/code-of-conduct",
-    "time": "2026-12-08T17:54:06.110876"
+    "time": "2026-12-09T03:27:44.694523"
   },
   {
     "title": "Microsoft Learn",
@@ -2693,7 +2757,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/en-us/training/",
-    "time": "2026-12-08T17:54:06.110896"
+    "time": "2026-12-09T03:27:44.694541"
   },
   {
     "title": "Become a partner",
@@ -2701,7 +2765,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://sponsor.microsoft.com/",
-    "time": "2026-12-08T17:54:06.110914"
+    "time": "2026-12-09T03:27:44.694558"
   },
   {
     "title": "Search all events",
@@ -2709,7 +2773,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:54:06.110936"
+    "time": "2026-12-09T03:27:44.694576"
   },
   {
     "title": "Microsoft Security",
@@ -2717,7 +2781,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/security",
-    "time": "2026-12-08T17:54:06.110956"
+    "time": "2026-12-09T03:27:44.694595"
   },
   {
     "title": "Microsoft Teams",
@@ -2725,7 +2789,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
-    "time": "2026-12-08T17:54:06.110982"
+    "time": "2026-12-09T03:27:44.694631"
   },
   {
     "title": "Microsoft HoloLens",
@@ -2733,7 +2797,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/hololens",
-    "time": "2026-12-08T17:54:06.111011"
+    "time": "2026-12-09T03:27:44.694655"
   },
   {
     "title": "Quantum computing",
@@ -2741,7 +2805,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://azure.microsoft.com/en-us/solutions/quantum-computing/",
-    "time": "2026-12-08T17:54:06.111033"
+    "time": "2026-12-09T03:27:44.694677"
   },
   {
     "title": "Financial services",
@@ -2749,7 +2813,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/industry/financial-services/banking",
-    "time": "2026-12-08T17:54:06.111062"
+    "time": "2026-12-09T03:27:44.694701"
   },
   {
     "title": "Become a partner",
@@ -2757,7 +2821,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://partner.microsoft.com/en-US/membership/cloud-solution-provider",
-    "time": "2026-12-08T17:54:06.111098"
+    "time": "2026-12-09T03:27:44.694730"
   },
   {
     "title": "Partner Network",
@@ -2765,7 +2829,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://partner.microsoft.com/en-us/membership",
-    "time": "2026-12-08T17:54:06.111116"
+    "time": "2026-12-09T03:27:44.694747"
   },
   {
     "title": "Microsoft Marketplace",
@@ -2773,7 +2837,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://marketplace.microsoft.com?icid=DSM_AllCommercial_Marketplace&ocid=cmm3c8ee9bs",
-    "time": "2026-12-08T17:54:06.111140"
+    "time": "2026-12-09T03:27:44.694769"
   },
   {
     "title": "Software companies",
@@ -2781,7 +2845,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/software-development-companies?icid=DSM_AllCommercial_SoftwareCompanies&ocid=cmm3c8ee9bs",
-    "time": "2026-12-08T17:54:06.111167"
+    "time": "2026-12-09T03:27:44.694794"
   },
   {
     "title": "Microsoft Advertising",
@@ -2789,7 +2853,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://about.ads.microsoft.com/en-us?s_cid=dig-src_uhfcomm",
-    "time": "2026-12-08T17:54:06.111191"
+    "time": "2026-12-09T03:27:44.694818"
   },
   {
     "title": "Developer Center",
@@ -2797,7 +2861,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/",
-    "time": "2026-12-08T17:54:06.111210"
+    "time": "2026-12-09T03:27:44.694835"
   },
   {
     "title": "Microsoft Learn",
@@ -2805,7 +2869,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111231"
+    "time": "2026-12-09T03:27:44.694855"
   },
   {
     "title": "Microsoft Research",
@@ -2813,7 +2877,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/research/",
-    "time": "2026-12-08T17:54:06.111250"
+    "time": "2026-12-09T03:27:44.694873"
   },
   {
     "title": "Innovation unlocked at Microsoft Ignite: Nov 17-20, 2026.",
@@ -2821,7 +2885,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111281"
+    "time": "2026-12-09T03:27:44.694903"
   },
   {
     "title": "Watch the keynote",
@@ -2829,7 +2893,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?LinkId=2385238&clcid=0x409&culture=en-us&country=us",
-    "time": "2026-12-08T17:54:06.111305"
+    "time": "2026-12-09T03:27:44.694925"
   },
   {
     "title": "Expand your network.Grow your knowledge.",
@@ -2837,7 +2901,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111330"
+    "time": "2026-12-09T03:27:44.694950"
   },
   {
     "title": "Explore all events",
@@ -2845,7 +2909,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:54:06.111377"
+    "time": "2026-12-09T03:27:44.694993"
   },
   {
     "title": "Featured events",
@@ -2853,7 +2917,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/#featuredevents",
-    "time": "2026-12-08T17:54:06.111444"
+    "time": "2026-12-09T03:27:44.695053"
   },
   {
     "title": "Events by category",
@@ -2861,7 +2925,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/#eventsbycategory",
-    "time": "2026-12-08T17:54:06.111482"
+    "time": "2026-12-09T03:27:44.695086"
   },
   {
     "title": "Upcoming events",
@@ -2869,7 +2933,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/#upcomingevents",
-    "time": "2026-12-08T17:54:06.111514"
+    "time": "2026-12-09T03:27:44.695116"
   },
   {
     "title": "Industry events",
@@ -2877,7 +2941,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/#industryevents",
-    "time": "2026-12-08T17:54:06.111545"
+    "time": "2026-12-09T03:27:44.695143"
   },
   {
     "title": "Additional learning",
@@ -2885,7 +2949,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/#additionallearning",
-    "time": "2026-12-08T17:54:06.111583"
+    "time": "2026-12-09T03:27:44.695179"
   },
   {
     "title": "Browse all events",
@@ -2893,7 +2957,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog",
-    "time": "2026-12-08T17:54:06.111621"
+    "time": "2026-12-09T03:27:44.695212"
   },
   {
     "title": "Discover events tailored to you",
@@ -2901,7 +2965,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111656"
+    "time": "2026-12-09T03:27:44.695235"
   },
   {
     "title": "Stay ahead of the curve",
@@ -2909,7 +2973,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111700"
+    "time": "2026-12-09T03:27:44.695276"
   },
   {
     "title": "Microsoft Ignite 2026",
@@ -2917,7 +2981,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111723"
+    "time": "2026-12-09T03:27:44.695296"
   },
   {
     "title": "Watch the keynote",
@@ -2925,7 +2989,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?LinkId=2386264&clcid=0x409&culture=en-us&country=us",
-    "time": "2026-12-08T17:54:06.111749"
+    "time": "2026-12-09T03:27:44.695319"
   },
   {
     "title": "Microsoft Frontier Transformation Summit",
@@ -2933,7 +2997,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111773"
+    "time": "2026-12-09T03:27:44.695343"
   },
   {
     "title": "Registration and details",
@@ -2941,7 +3005,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?LinkId=2390132&clcid=0x409&culture=en-us&country=us",
-    "time": "2026-12-08T17:54:06.111801"
+    "time": "2026-12-09T03:27:44.695370"
   },
   {
     "title": "Microsoft Discovery Sessions",
@@ -2949,7 +3013,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111824"
+    "time": "2026-12-09T03:27:44.695393"
   },
   {
     "title": "Pursue your interests",
@@ -2957,7 +3021,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111850"
+    "time": "2026-12-09T03:27:44.695417"
   },
   {
     "title": "Decision-makers",
@@ -2965,7 +3029,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.111959"
+    "time": "2026-12-09T03:27:44.695516"
   },
   {
     "title": "Explore related events",
@@ -2973,7 +3037,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Adecision-makers&scenario=events",
-    "time": "2026-12-08T17:54:06.111991"
+    "time": "2026-12-09T03:27:44.695547"
   },
   {
     "title": "Explore related events",
@@ -2981,7 +3045,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Adevelopers&scenario=events",
-    "time": "2026-12-08T17:54:06.112023"
+    "time": "2026-12-09T03:27:44.695581"
   },
   {
     "title": "Explore related events",
@@ -2989,7 +3053,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Aexecutives&scenario=events",
-    "time": "2026-12-08T17:54:06.112054"
+    "time": "2026-12-09T03:27:44.695618"
   },
   {
     "title": "IT professionals",
@@ -2997,7 +3061,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112073"
+    "time": "2026-12-09T03:27:44.695638"
   },
   {
     "title": "Explore related events",
@@ -3005,7 +3069,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Ait-professionals&scenario=events",
-    "time": "2026-12-08T17:54:06.112102"
+    "time": "2026-12-09T03:27:44.695664"
   },
   {
     "title": "Explore related events",
@@ -3013,7 +3077,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Apartners&scenario=events",
-    "time": "2026-12-08T17:54:06.112131"
+    "time": "2026-12-09T03:27:44.695690"
   },
   {
     "title": "Students and education",
@@ -3021,7 +3085,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112153"
+    "time": "2026-12-09T03:27:44.695709"
   },
   {
     "title": "Explore related events",
@@ -3029,7 +3093,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Astudents-and-education&scenario=events",
-    "time": "2026-12-08T17:54:06.112182"
+    "time": "2026-12-09T03:27:44.695738"
   },
   {
     "title": "Other professionals",
@@ -3037,7 +3101,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112201"
+    "time": "2026-12-09T03:27:44.695756"
   },
   {
     "title": "Explore related events",
@@ -3045,7 +3109,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=audience%3Aother-professionals&scenario=events",
-    "time": "2026-12-08T17:54:06.112229"
+    "time": "2026-12-09T03:27:44.695780"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -3053,7 +3117,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:54:06.112260"
+    "time": "2026-12-09T03:27:44.695811"
   },
   {
     "title": "Explore related events",
@@ -3061,7 +3125,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Aai&scenario=events",
-    "time": "2026-12-08T17:54:06.112426"
+    "time": "2026-12-09T03:27:44.695956"
   },
   {
     "title": "Business applications",
@@ -3069,7 +3133,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112447"
+    "time": "2026-12-09T03:27:44.695976"
   },
   {
     "title": "Explore related events",
@@ -3077,7 +3141,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Abusiness-applications&scenario=events",
-    "time": "2026-12-08T17:54:06.112474"
+    "time": "2026-12-09T03:27:44.696001"
   },
   {
     "title": "Explore related events",
@@ -3085,7 +3149,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Acloud-platform&scenario=events",
-    "time": "2026-12-08T17:54:06.112505"
+    "time": "2026-12-09T03:27:44.696027"
   },
   {
     "title": "Data and analytics",
@@ -3093,7 +3157,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112523"
+    "time": "2026-12-09T03:27:44.696044"
   },
   {
     "title": "Explore related events",
@@ -3101,7 +3165,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adata-and-analytics&scenario=events",
-    "time": "2026-12-08T17:54:06.112549"
+    "time": "2026-12-09T03:27:44.696068"
   },
   {
     "title": "Developer tools",
@@ -3109,7 +3173,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112567"
+    "time": "2026-12-09T03:27:44.696084"
   },
   {
     "title": "Explore related events",
@@ -3117,7 +3181,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adeveloper-tools&scenario=events",
-    "time": "2026-12-08T17:54:06.112595"
+    "time": "2026-12-09T03:27:44.696108"
   },
   {
     "title": "Explore related events",
@@ -3125,7 +3189,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adevices&scenario=events",
-    "time": "2026-12-08T17:54:06.112624"
+    "time": "2026-12-09T03:27:44.696135"
   },
   {
     "title": "Industry focused",
@@ -3133,7 +3197,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.112642"
+    "time": "2026-12-09T03:27:44.696153"
   },
   {
     "title": "Explore related events",
@@ -3141,7 +3205,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Aindustry-focused&scenario=events",
-    "time": "2026-12-08T17:54:06.112678"
+    "time": "2026-12-09T03:27:44.696177"
   },
   {
     "title": "Explore related events",
@@ -3149,7 +3213,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Ainfrastructure&scenario=events",
-    "time": "2026-12-08T17:54:06.112707"
+    "time": "2026-12-09T03:27:44.696202"
   },
   {
     "title": "Explore related events",
@@ -3157,7 +3221,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Aproductivity&scenario=events",
-    "time": "2026-12-08T17:54:06.112735"
+    "time": "2026-12-09T03:27:44.696227"
   },
   {
     "title": "Explore related events",
@@ -3165,7 +3229,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Asecurity&scenario=events",
-    "time": "2026-12-08T17:54:06.112765"
+    "time": "2026-12-09T03:27:44.696251"
   },
   {
     "title": "Explore related events",
@@ -3173,7 +3237,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Asustainability&scenario=events",
-    "time": "2026-12-08T17:54:06.112796"
+    "time": "2026-12-09T03:27:44.696277"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -3181,7 +3245,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:54:06.112824"
+    "time": "2026-12-09T03:27:44.696305"
   },
   {
     "title": "Explore related events",
@@ -3189,7 +3253,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Aazure&scenario=events",
-    "time": "2026-12-08T17:54:06.112980"
+    "time": "2026-12-09T03:27:44.696439"
   },
   {
     "title": "Explore related events",
@@ -3197,7 +3261,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Adynamics-365&scenario=events",
-    "time": "2026-12-08T17:54:06.113012"
+    "time": "2026-12-09T03:27:44.696466"
   },
   {
     "title": "Explore related events",
@@ -3205,7 +3269,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-365&scenario=events",
-    "time": "2026-12-08T17:54:06.113041"
+    "time": "2026-12-09T03:27:44.696491"
   },
   {
     "title": "Copilot and Agents",
@@ -3213,7 +3277,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113060"
+    "time": "2026-12-09T03:27:44.696509"
   },
   {
     "title": "Explore related events",
@@ -3221,7 +3285,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-copilot&scenario=events",
-    "time": "2026-12-08T17:54:06.113088"
+    "time": "2026-12-09T03:27:44.696533"
   },
   {
     "title": "Microsoft Fabric",
@@ -3229,7 +3293,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113106"
+    "time": "2026-12-09T03:27:44.696549"
   },
   {
     "title": "Explore related events",
@@ -3237,7 +3301,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-fabric&scenario=events",
-    "time": "2026-12-08T17:54:06.113135"
+    "time": "2026-12-09T03:27:44.696573"
   },
   {
     "title": "Explore related events",
@@ -3245,7 +3309,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-power-platform&scenario=events%20",
-    "time": "2026-12-08T17:54:06.113165"
+    "time": "2026-12-09T03:27:44.696608"
   },
   {
     "title": "Microsoft Security",
@@ -3253,7 +3317,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113183"
+    "time": "2026-12-09T03:27:44.696628"
   },
   {
     "title": "Explore related events",
@@ -3261,7 +3325,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Amicrosoft-security&scenario=events",
-    "time": "2026-12-08T17:54:06.113210"
+    "time": "2026-12-09T03:27:44.696654"
   },
   {
     "title": "Explore related events",
@@ -3269,7 +3333,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Apower-bi&scenario=events",
-    "time": "2026-12-08T17:54:06.113239"
+    "time": "2026-12-09T03:27:44.696679"
   },
   {
     "title": "Explore related events",
@@ -3277,7 +3341,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Asurface&scenario=events",
-    "time": "2026-12-08T17:54:06.113267"
+    "time": "2026-12-09T03:27:44.696704"
   },
   {
     "title": "Explore related events",
@@ -3285,7 +3349,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=product%3Awindows&scenario=events",
-    "time": "2026-12-08T17:54:06.113295"
+    "time": "2026-12-09T03:27:44.696728"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -3293,7 +3357,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:54:06.113322"
+    "time": "2026-12-09T03:27:44.696755"
   },
   {
     "title": "Join an event at your next earliest opportunity",
@@ -3301,7 +3365,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113351"
+    "time": "2026-12-09T03:27:44.696781"
   },
   {
     "title": "View all AI events",
@@ -3309,7 +3373,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?&filters=topic%3Aai&scenario=events",
-    "time": "2026-12-08T17:54:06.113456"
+    "time": "2026-12-09T03:27:44.696869"
   },
   {
     "title": "Registration and details",
@@ -3317,7 +3381,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113490"
+    "time": "2026-12-09T03:27:44.696899"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -3325,7 +3389,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113513"
+    "time": "2026-12-09T03:27:44.696921"
   },
   {
     "title": "Watch on demand",
@@ -3333,7 +3397,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113542"
+    "time": "2026-12-09T03:27:44.696945"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -3341,7 +3405,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113564"
+    "time": "2026-12-09T03:27:44.696967"
   },
   {
     "title": "Watch on demand",
@@ -3349,7 +3413,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113591"
+    "time": "2026-12-09T03:27:44.696989"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -3357,7 +3421,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113616"
+    "time": "2026-12-09T03:27:44.697013"
   },
   {
     "title": "Watch on demand",
@@ -3365,7 +3429,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113642"
+    "time": "2026-12-09T03:27:44.697035"
   },
   {
     "title": "Productivity, Security, and Data Protection",
@@ -3373,7 +3437,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113676"
+    "time": "2026-12-09T03:27:44.697060"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -3381,7 +3445,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:54:06.113704"
+    "time": "2026-12-09T03:27:44.697086"
   },
   {
     "title": "View all Developer tools events",
@@ -3389,7 +3453,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Adeveloper-tools&scenario=events",
-    "time": "2026-12-08T17:54:06.113798"
+    "time": "2026-12-09T03:27:44.697171"
   },
   {
     "title": "Registration and details",
@@ -3397,7 +3461,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113836"
+    "time": "2026-12-09T03:27:44.697199"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -3405,7 +3469,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113859"
+    "time": "2026-12-09T03:27:44.697221"
   },
   {
     "title": "Watch on demand",
@@ -3413,7 +3477,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113884"
+    "time": "2026-12-09T03:27:44.697245"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -3421,7 +3485,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113909"
+    "time": "2026-12-09T03:27:44.697268"
   },
   {
     "title": "Watch on demand",
@@ -3429,7 +3493,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113934"
+    "time": "2026-12-09T03:27:44.697291"
   },
   {
     "title": "Exploring Identity and Access Management",
@@ -3437,7 +3501,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113958"
+    "time": "2026-12-09T03:27:44.697314"
   },
   {
     "title": "Watch on demand",
@@ -3445,7 +3509,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.113983"
+    "time": "2026-12-09T03:27:44.697335"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -3453,7 +3517,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:54:06.114008"
+    "time": "2026-12-09T03:27:44.697360"
   },
   {
     "title": "View all Security events",
@@ -3461,7 +3525,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/search-catalog/?filters=topic%3Asecurity&scenario=events",
-    "time": "2026-12-08T17:54:06.114099"
+    "time": "2026-12-09T03:27:44.697442"
   },
   {
     "title": "Registration and details",
@@ -3469,7 +3533,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114130"
+    "time": "2026-12-09T03:27:44.697470"
   },
   {
     "title": "Mastering Power Platform Security",
@@ -3477,7 +3541,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114154"
+    "time": "2026-12-09T03:27:44.697492"
   },
   {
     "title": "Watch on demand",
@@ -3485,7 +3549,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114180"
+    "time": "2026-12-09T03:27:44.697513"
   },
   {
     "title": "Data Security Posture Management for AI",
@@ -3493,7 +3557,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114203"
+    "time": "2026-12-09T03:27:44.697536"
   },
   {
     "title": "Watch on demand",
@@ -3501,7 +3565,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114230"
+    "time": "2026-12-09T03:27:44.697556"
   },
   {
     "title": "Exploring Identity and Access Management",
@@ -3509,7 +3573,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114253"
+    "time": "2026-12-09T03:27:44.697579"
   },
   {
     "title": "Watch on demand",
@@ -3517,7 +3581,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114278"
+    "time": "2026-12-09T03:27:44.697607"
   },
   {
     "title": "Back to carousel navigation controls",
@@ -3525,7 +3589,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "javascript:void(0);",
-    "time": "2026-12-08T17:54:06.114306"
+    "time": "2026-12-09T03:27:44.697637"
   },
   {
     "title": "Join us at an upcoming industry event",
@@ -3533,7 +3597,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114335"
+    "time": "2026-12-09T03:27:44.697666"
   },
   {
     "title": "Become a Sponsor",
@@ -3541,7 +3605,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114358"
+    "time": "2026-12-09T03:27:44.697688"
   },
   {
     "title": "Select and plan your next event experience",
@@ -3549,7 +3613,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114386"
+    "time": "2026-12-09T03:27:44.697715"
   },
   {
     "title": "Find events to fit your needs",
@@ -3557,7 +3621,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114409"
+    "time": "2026-12-09T03:27:44.697737"
   },
   {
     "title": "Building a more accessible future",
@@ -3565,7 +3629,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114436"
+    "time": "2026-12-09T03:27:44.697763"
   },
   {
     "title": "Microsoft Events Code of Conduct",
@@ -3573,7 +3637,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114464"
+    "time": "2026-12-09T03:27:44.697788"
   },
   {
     "title": "Follow Microsoft Events",
@@ -3581,7 +3645,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://events.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114490"
+    "time": "2026-12-09T03:27:44.697814"
   },
   {
     "title": "Surface Laptop Ultra",
@@ -3589,7 +3653,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra",
-    "time": "2026-12-08T17:54:06.114528"
+    "time": "2026-12-09T03:27:44.697850"
   },
   {
     "title": "Surface RTX Spark Dev Box",
@@ -3597,7 +3661,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox",
-    "time": "2026-12-08T17:54:06.114562"
+    "time": "2026-12-09T03:27:44.697883"
   },
   {
     "title": "Explore Copilot",
@@ -3605,7 +3669,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_WhatsNew_Copilot",
-    "time": "2026-12-08T17:54:06.114583"
+    "time": "2026-12-09T03:27:44.697904"
   },
   {
     "title": "Explore Microsoft products",
@@ -3613,7 +3677,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/microsoft-products-and-apps",
-    "time": "2026-12-08T17:54:06.114607"
+    "time": "2026-12-09T03:27:44.697927"
   },
   {
     "title": "Windows 11 apps",
@@ -3621,7 +3685,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps",
-    "time": "2026-12-08T17:54:06.114630"
+    "time": "2026-12-09T03:27:44.697949"
   },
   {
     "title": "Account profile",
@@ -3629,7 +3693,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://account.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114656"
+    "time": "2026-12-09T03:27:44.697965"
   },
   {
     "title": "Download Center",
@@ -3637,7 +3701,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/download",
-    "time": "2026-12-08T17:54:06.114675"
+    "time": "2026-12-09T03:27:44.697982"
   },
   {
     "title": "Microsoft Store support",
@@ -3645,7 +3709,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?linkid=2139749",
-    "time": "2026-12-08T17:54:06.114699"
+    "time": "2026-12-09T03:27:44.698003"
   },
   {
     "title": "Certified Refurbished",
@@ -3653,7 +3717,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/certified-refurbished-products",
-    "time": "2026-12-08T17:54:06.114726"
+    "time": "2026-12-09T03:27:44.698030"
   },
   {
     "title": "Why buy from Microsoft Store",
@@ -3661,7 +3725,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store?icid=DSM_Footer_MicrosoftStore_WhyBuy",
-    "time": "2026-12-08T17:54:06.114759"
+    "time": "2026-12-09T03:27:44.698060"
   },
   {
     "title": "Flexible Payments",
@@ -3669,7 +3733,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc",
-    "time": "2026-12-08T17:54:06.114783"
+    "time": "2026-12-09T03:27:44.698082"
   },
   {
     "title": "Microsoft in education",
@@ -3677,7 +3741,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education",
-    "time": "2026-12-08T17:54:06.114804"
+    "time": "2026-12-09T03:27:44.698102"
   },
   {
     "title": "Devices for education",
@@ -3685,7 +3749,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/devices/overview",
-    "time": "2026-12-08T17:54:06.114827"
+    "time": "2026-12-09T03:27:44.698124"
   },
   {
     "title": "Microsoft Teams for Education",
@@ -3693,7 +3757,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/products/teams",
-    "time": "2026-12-08T17:54:06.114851"
+    "time": "2026-12-09T03:27:44.698148"
   },
   {
     "title": "Microsoft 365 Education",
@@ -3701,7 +3765,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/products/microsoft-365",
-    "time": "2026-12-08T17:54:06.114875"
+    "time": "2026-12-09T03:27:44.698170"
   },
   {
     "title": "How to buy for your school",
@@ -3709,7 +3773,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/education/how-to-buy",
-    "time": "2026-12-08T17:54:06.114897"
+    "time": "2026-12-09T03:27:44.698191"
   },
   {
     "title": "Educator training and development",
@@ -3717,7 +3781,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://education.microsoft.com/",
-    "time": "2026-12-08T17:54:06.114919"
+    "time": "2026-12-09T03:27:44.698213"
   },
   {
     "title": "Deals for students and parents",
@@ -3725,7 +3789,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/store/b/education",
-    "time": "2026-12-08T17:54:06.114943"
+    "time": "2026-12-09T03:27:44.698236"
   },
   {
     "title": "AI for education",
@@ -3733,7 +3797,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/education/ai-in-education",
-    "time": "2026-12-08T17:54:06.114964"
+    "time": "2026-12-09T03:27:44.698257"
   },
   {
     "title": "Microsoft Security",
@@ -3741,7 +3805,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/security",
-    "time": "2026-12-08T17:54:06.114985"
+    "time": "2026-12-09T03:27:44.698276"
   },
   {
     "title": "Microsoft Power Platform",
@@ -3749,7 +3813,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/power-platform",
-    "time": "2026-12-08T17:54:06.115012"
+    "time": "2026-12-09T03:27:44.698301"
   },
   {
     "title": "Microsoft Teams",
@@ -3757,7 +3821,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
-    "time": "2026-12-08T17:54:06.115033"
+    "time": "2026-12-09T03:27:44.698321"
   },
   {
     "title": "Microsoft Copilot",
@@ -3765,7 +3829,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_Business_Copilot",
-    "time": "2026-12-08T17:54:06.115055"
+    "time": "2026-12-09T03:27:44.698341"
   },
   {
     "title": "Microsoft Developer",
@@ -3773,7 +3837,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://developer.microsoft.com/en-us/",
-    "time": "2026-12-08T17:54:06.115078"
+    "time": "2026-12-09T03:27:44.698363"
   },
   {
     "title": "Microsoft Learn",
@@ -3781,7 +3845,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://learn.microsoft.com/",
-    "time": "2026-12-08T17:54:06.115095"
+    "time": "2026-12-09T03:27:44.698378"
   },
   {
     "title": "Support for AI marketplace apps",
@@ -3789,7 +3853,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98",
-    "time": "2026-12-08T17:54:06.115128"
+    "time": "2026-12-09T03:27:44.698410"
   },
   {
     "title": "Microsoft Tech Community",
@@ -3797,7 +3861,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://techcommunity.microsoft.com/",
-    "time": "2026-12-08T17:54:06.115149"
+    "time": "2026-12-09T03:27:44.698429"
   },
   {
     "title": "Microsoft Marketplace",
@@ -3805,7 +3869,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98",
-    "time": "2026-12-08T17:54:06.115174"
+    "time": "2026-12-09T03:27:44.698452"
   },
   {
     "title": "Software companies",
@@ -3813,7 +3877,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98",
-    "time": "2026-12-08T17:54:06.115201"
+    "time": "2026-12-09T03:27:44.698477"
   },
   {
     "title": "About Microsoft",
@@ -3821,7 +3885,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/about",
-    "time": "2026-12-08T17:54:06.115221"
+    "time": "2026-12-09T03:27:44.698496"
   },
   {
     "title": "Privacy at Microsoft",
@@ -3829,7 +3893,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy",
-    "time": "2026-12-08T17:54:06.115246"
+    "time": "2026-12-09T03:27:44.698521"
   },
   {
     "title": "Diversity and inclusion",
@@ -3837,7 +3901,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity",
-    "time": "2026-12-08T17:54:06.115273"
+    "time": "2026-12-09T03:27:44.698548"
   },
   {
     "title": "English (United States)",
@@ -3845,7 +3909,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://www.microsoft.com/en-us/events/locale",
-    "time": "2026-12-08T17:54:06.115298"
+    "time": "2026-12-09T03:27:44.698572"
   },
   {
     "title": "Your Privacy Choices Opt-Out IconYour Privacy Choices",
@@ -3853,7 +3917,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://aka.ms/yourcaliforniaprivacychoices",
-    "time": "2026-12-08T17:54:06.115332"
+    "time": "2026-12-09T03:27:44.698612"
   },
   {
     "title": "Your Privacy Choices Opt-Out IconYour Privacy Choices",
@@ -3861,7 +3925,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://aka.ms/yourcaliforniaprivacychoices",
-    "time": "2026-12-08T17:54:06.115361"
+    "time": "2026-12-09T03:27:44.698642"
   },
   {
     "title": "Consumer Health Privacy",
@@ -3869,7 +3933,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://go.microsoft.com/fwlink/?linkid=2259814",
-    "time": "2026-12-08T17:54:06.115383"
+    "time": "2026-12-09T03:27:44.698662"
   },
   {
     "title": "Contact Microsoft",
@@ -3877,23 +3941,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://support.microsoft.com/contactus",
-    "time": "2026-12-08T17:54:06.115404"
-  },
-  {
-    "title": "AI Business Solutions (ABS)",
-    "source": "Web: LevelUp Home",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/courses?solution_areas=81034",
-    "link": "https://skillupwithlevelup.com/courses?solution_areas=81034",
-    "time": "2026-12-08T17:54:09.520881"
-  },
-  {
-    "title": "AI Business Solutions (ABS)",
-    "source": "Web: LevelUp Home",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/certification-prep-on-demand?solution_areas=81034",
-    "link": "https://skillupwithlevelup.com/certification-prep-on-demand?solution_areas=81034",
-    "time": "2026-12-08T17:54:09.520937"
+    "time": "2026-12-09T03:27:44.698684"
   },
   {
     "title": "Technofocus Privacy Statement",
@@ -3901,39 +3949,31 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://technofocus.ai/privacy",
-    "time": "2026-12-08T17:54:09.521543"
+    "time": "2026-12-09T03:27:47.993329"
   },
   {
-    "title": "Duration -\n                                                        10 HoursAB-100: Agentic AI Business Solutions ArchitectAs a learner for this certif",
+    "title": "Duration -\n                                                        10 HoursAB-210: Dynamics 365 Sales AI Consultant Associate - ENThis certification p",
     "source": "Web: LevelUp Courses",
     "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2426785",
-    "link": "https://skillupwithlevelup.com/course-detail/2426785",
-    "time": "2026-12-08T17:54:16.083236"
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2620379",
+    "link": "https://skillupwithlevelup.com/course-detail/2620379",
+    "time": "2026-12-09T03:27:54.544366"
   },
   {
-    "title": "Duration -\n                                                        12 HoursAB-730 & AB-731: AI Business Certification Prep – ENAB-730: AI Business Pro",
+    "title": "Duration -\n                                                        10 HoursAB-250: Transforming Contact Center Experiences with AI in Dynamics 365 - E",
     "source": "Web: LevelUp Courses",
     "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2331326",
-    "link": "https://skillupwithlevelup.com/course-detail/2331326",
-    "time": "2026-12-08T17:54:16.083504"
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2620389",
+    "link": "https://skillupwithlevelup.com/course-detail/2620389",
+    "time": "2026-12-09T03:27:54.544485"
   },
   {
-    "title": "Duration -\n                                                        20 HoursAccelerate Agentic AIThis is a comprehensive learning journey designed to r",
+    "title": "Duration -\n                                                        10 HoursAB-410: Intelligent Applications Builder Associate - ENThis certification p",
     "source": "Web: LevelUp Courses",
     "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2307124",
-    "link": "https://skillupwithlevelup.com/course-detail/2307124",
-    "time": "2026-12-08T17:54:16.083656"
-  },
-  {
-    "title": "Duration -\n                                                        1 HourAccelerate Agentic AI - Frontier Engineer AssessmentTake this Frontier Transf",
-    "source": "Web: LevelUp Courses",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2431478",
-    "link": "https://skillupwithlevelup.com/course-detail/2431478",
-    "time": "2026-12-08T17:54:16.083747"
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2620361",
+    "link": "https://skillupwithlevelup.com/course-detail/2620361",
+    "time": "2026-12-09T03:27:54.544580"
   },
   {
     "title": "Duration -\n                                                        4 HoursAccelerate data insights with Copilot in Power BICopilot helps you use the t",
@@ -3941,47 +3981,7 @@
     "tier": null,
     "reason": "EXCLUDED: 'how to prepare'",
     "link": "https://skillupwithlevelup.com/course-detail/1762290",
-    "time": "2026-12-08T17:54:16.083793"
-  },
-  {
-    "title": "Duration -\n                                                        1.5 HoursAccelerate Frontier transformation with Microsoft Copilot, Cowork & Agents",
-    "source": "Web: LevelUp Courses",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/1788071",
-    "link": "https://skillupwithlevelup.com/course-detail/1788071",
-    "time": "2026-12-08T17:54:16.083929"
-  },
-  {
-    "title": "Duration -\n                                                        6 HoursAccelerate Transformation with Microsoft Cloud and AI technologies through A",
-    "source": "Web: LevelUp Courses",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2262864",
-    "link": "https://skillupwithlevelup.com/course-detail/2262864",
-    "time": "2026-12-08T17:54:16.084081"
-  },
-  {
-    "title": "Duration -\n                                                        1 HourActivate organizational intelligence with Microsoft IQThis course explores ho",
-    "source": "Web: LevelUp Courses",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2435386",
-    "link": "https://skillupwithlevelup.com/course-detail/2435386",
-    "time": "2026-12-08T17:54:16.084242"
-  },
-  {
-    "title": "Duration -\n                                                        1 HourActivate Organizational Intelligence with Microsoft IQ - Frontier Engineer As",
-    "source": "Web: LevelUp Courses",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2421493",
-    "link": "https://skillupwithlevelup.com/course-detail/2421493",
-    "time": "2026-12-08T17:54:16.084341"
-  },
-  {
-    "title": "Duration -\n                                                        30 MinuteAdditional ResellersThis training module provides a comprehensive overview",
-    "source": "Web: LevelUp Courses",
-    "tier": "EVENT",
-    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2440103",
-    "link": "https://skillupwithlevelup.com/course-detail/2440103",
-    "time": "2026-12-08T17:54:16.084446"
+    "time": "2026-12-09T03:27:54.544709"
   },
   {
     "title": "Technofocus Privacy Statement",
@@ -3989,7 +3989,7 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://technofocus.ai/privacy",
-    "time": "2026-12-08T17:54:16.084529"
+    "time": "2026-12-09T03:27:54.544867"
   },
   {
     "title": "Technofocus Privacy Statement",
@@ -3997,6 +3997,6 @@
     "tier": null,
     "reason": "No voucher phrase matched",
     "link": "https://technofocus.ai/privacy",
-    "time": "2026-12-08T17:54:22.428267"
+    "time": "2026-12-09T03:28:00.635518"
   }
 ]
