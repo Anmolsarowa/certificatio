@@ -352,5 +352,11 @@
     "source": "LevelUp Courses",
     "priority": "EVENT",
     "seen_at": "2026-12-09T03:27:54.544584"
+  },
+  "0b7f3feeb6775c2e9c21692b64c3e990": {
+    "link": "https://preview.skillupwithlevelup.com/",
+    "source": "LevelUp Home",
+    "priority": "EVENT",
+    "seen_at": "2026-12-18T12:15:05.150310"
   }
 }
