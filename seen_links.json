@@ -1,10 +1,4 @@
 {
-  "55363a54b246635385ff6586a4427dd0": {
-    "link": "https://skillupwithlevelup.com/course-detail/2650970",
-    "source": "LevelUp Courses",
-    "priority": "EVENT",
-    "seen_at": "2026-11-19T22:01:25.285153"
-  },
   "e536e33d2ec55e75f1ad78043e2b6c24": {
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXVZYTVJak11THkxVFhKSHhYdE16dDFBUkZFVGkyMW1RNFRxeHlpV1JGZnBOWC1HVGtmNWF2UE9VYXBwX1RUNEplTklybmlvUEExaUFwZlA3bUpEdGdTMzJGSEUtTVFTd1FOanhjQms1REwtUnZRWVMxVjJUeXdMZGZnenlRUDN3Y3JPX2R1dS15bGVCdEtUVkZMNA?oc=5",
     "source": "Google News: MS Cert Voucher",
@@ -370,5 +364,11 @@
     "source": "Google News: Virtual Training Day",
     "priority": "EVENT",
     "seen_at": "2026-12-19T16:43:40.266193"
+  },
+  "55363a54b246635385ff6586a4427dd0": {
+    "link": "https://skillupwithlevelup.com/course-detail/2650970",
+    "source": "LevelUp Courses",
+    "priority": "EVENT",
+    "seen_at": "2026-12-20T00:35:43.711628"
   }
 }

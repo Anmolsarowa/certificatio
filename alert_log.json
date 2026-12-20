@@ -1,14 +1,6 @@
 [
   {
     "tier": "EVENT",
-    "title": "Microsoft Learn profile",
-    "link": "https://learn.microsoft.com/en-us/users/me/challenges",
-    "source": "Web: Microsoft Learn Challenges",
-    "reason": "Voucher URL pattern matched: https://learn.microsoft.com/en-us/users/me/challenges",
-    "found_at": "2026-09-28T04:29:33.535108"
-  },
-  {
-    "tier": "EVENT",
     "title": "Microsoft Virtual Training Days",
     "link": "https://www.microsoft.com/en-us/events/category/microsoft-virtual-training-days",
     "source": "Web: Microsoft Virtual Training Days",
@@ -1598,5 +1590,13 @@
     "source": "Google News: Virtual Training Day",
     "reason": "Event voucher phrase: 'virtual training day'",
     "found_at": "2026-12-19T16:43:40.266188"
+  },
+  {
+    "tier": "EVENT",
+    "title": "Duration -\n                                                        10 HoursAB-620: Design and build integrated AI agent solutions in Copilot Studio - ",
+    "link": "https://skillupwithlevelup.com/course-detail/2650970",
+    "source": "Web: LevelUp Courses",
+    "reason": "Voucher URL pattern matched: https://skillupwithlevelup.com/course-detail/2650970",
+    "found_at": "2026-12-20T00:35:43.711623"
   }
 ]
